@@ -25,6 +25,12 @@ AA = dict(x=3.40, y=9.30, w=43.20, h=57.60)              # active area
 TAPE_T = 0.50
 SD_T = 3.00                                              # SD socket height below the module PCB (caliper, 2026-12-01)
 J4_X0, J4_Y = 50.0 - 21.19 - 3 * PITCH, 3.00            # SD header pin 1 (SD_CS)
+# SD slot opening, measured by caliper from underneath (2026-12-01): 26.1 mm from the display-end edge and 34.8 mm from
+# the header-end edge of the 86 mm PCB, so 25.1 mm wide (about +/-0.7 mm: the calipers can't reach the edge exactly).
+SD_SLOT_Y0, SD_SLOT_Y1 = 26.1, 86.0 - 34.8               # front-view y of the opening
+SD_WALL = 0.30                                           # metal shell thickness (assumed)
+SD_CARD_W, SD_CARD_L, SD_CARD_T = 24.0, 32.0, 2.10       # full-size SD card
+SD_CARD_BELOW_TOP = 6.90                                 # card bottom this far below the display's top surface (measured)
 SPACER = 2.54                                            # header plastic height
 SOCKET_H = 8.5                                           # female header socket body height on host
 SOCKET_TAIL = 3.0                                        # socket tail length below host board top
@@ -212,6 +218,14 @@ def model():
 
     # SD card socket on the back (outline from drawing back view; height measured: PCB + screen 4.5 mm, 7.5 mm overall)
     sd = box(0.9, 24.6, 19.9, 53.9, z_pcb0 - SD_T, z_pcb0)
+    # the card slot: open at the board-edge side (front-view x = 0.9), closed at the far end
+    sd_cav = box(0.5, SD_SLOT_Y0, 19.9 - SD_WALL, SD_SLOT_Y1, z_pcb0 - SD_T + SD_WALL, z_pcb0 - 0.2)
+    sd = sd.cut(sd_cav)
+    # a full-size card pushed home, its far end near the slot's closed end, sticking out past the board edge
+    card_z0 = z_lcd1 - SD_CARD_BELOW_TOP
+    card_x1 = 19.9 - SD_WALL - 0.2
+    card_yc = (SD_SLOT_Y0 + SD_SLOT_Y1) / 2
+    card = box(card_x1 - SD_CARD_L, card_yc - SD_CARD_W / 2, card_x1, card_yc + SD_CARD_W / 2, card_z0, card_z0 + SD_CARD_T)
     # a few back-side SMD parts are omitted (all < 2.2 mm)
 
     # J2 (1x14) and J4 (1x04 SD) headers: plastic + pins (long tail toward host board)
@@ -259,6 +273,7 @@ def model():
     a.add(aa, name="active_area", color=cq.Color(0.05, 0.05, 0.08))
     a.add(fpc, name="fpc", color=cq.Color(0.80, 0.55, 0.15))
     a.add(sd, name="sd_socket", color=cq.Color(0.75, 0.75, 0.78))
+    a.add(card, name="sd_card", color=cq.Color(0.10, 0.10, 0.45))
     a.add(plastic, name="header_body", color=cq.Color(0.1, 0.1, 0.1))
     a.add(pins, name="header_pins", color=cq.Color(0.85, 0.75, 0.35))
     a.add(sock, name="socket_body", color=cq.Color(0.12, 0.12, 0.12))
