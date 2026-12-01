@@ -1,0 +1,25 @@
+Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+A1,RaspberryPi_Pico,RaspberryPi_Pico_SMD_HandSolder,58.605,-47.291,0.0,top
+C1,0.1uF,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,82.55,-49.7625,-90.0,top
+C10,0.1uF,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,95.25,-61.9975,-90.0,top
+C2,0.1uF,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,82.55,-54.3775,-90.0,top
+C3,0.1uF,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,77.7025,-50.038,180.0,top
+C4,0.1uF,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,77.7455,-54.61,180.0,top
+C5,0.1uF,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,95.25,-48.4925,-90.0,top
+C6,0.1uF,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,82.55,-62.4625,-90.0,top
+C7,0.1uF,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,82.55,-67.0775,-90.0,top
+C8,0.1uF,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,77.7025,-62.23,180.0,top
+C9,0.1uF,C_0805_2012Metric_Pad1.18x1.45mm_HandSolder,77.7025,-67.31,180.0,top
+D1,MBR0520LT1G,D_SOD-123,40.514,-41.0972,180.0,top
+DS1,MSP2806_2.8in_TFT_SPI,MSP2806_2.8in_TFT_SPI,79.7286,-68.9356,90.0,top
+H1,MountingHole,MountingHole_3.2mm_M3_DIN965,39.624,-46.99,0.0,top
+H2,MountingHole,MountingHole_3.2mm_M3_DIN965,115.697,-46.99,0.0,top
+H3,MountingHole,MountingHole_3.2mm_M3_DIN965,115.697,-90.932,0.0,top
+H4,MountingHole,MountingHole_3.2mm_M3_DIN965,39.624,-90.932,0.0,top
+J1,DEBUG,PinHeader_1x06_P2.54mm_Vertical,38.862,-29.8366,0.0,top
+J2,RS232,PinHeader_1x07_P2.54mm_Vertical,107.95,-40.005,90.0,top
+J3,OLED,PinHeader_1x04_P2.54mm_Vertical,59.055,-83.185,-90.0,top
+J5,DIN-8,DIN-8SA_FM6728_Horizontal,84.796,-30.888,0.0,top
+SW1,RotaryEncoder_Switch,PinHeader_1x05_P2.54mm_Vertical,120.269,-29.3624,0.0,top
+U2,MAX3232,SOIC-16_3.9x9.9mm_P1.27mm,88.965,-53.213,270.0,top
+U3,MAX3232,SOIC-16_3.9x9.9mm_P1.27mm,88.965,-66.675,270.0,top

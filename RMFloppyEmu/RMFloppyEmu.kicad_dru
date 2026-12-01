@@ -1,0 +1,9 @@
+(version 1)
+(rule "DS1 sits above the board"
+  (constraint courtyard_clearance)
+  (severity ignore)
+  (condition "A.Reference == 'DS1' || B.Reference == 'DS1'"))
+(rule "DS1 holes overlap mounting holes"
+  (constraint hole_to_hole)
+  (severity ignore)
+  (condition "A.Reference == 'DS1' || B.Reference == 'DS1'"))

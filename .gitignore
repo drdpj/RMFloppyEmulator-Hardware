@@ -1,0 +1,17 @@
+# KiCad lock and autosave files
+~*.lck
+*.lck
+_autosave-*
+*-save.*
+
+# KiCad backup and per-user state
+*.bak
+*.sch-bak
+*.000
+*.kicad_prl
+fp-info-cache
+
+# OS and editor junk
+Thumbs.db
+desktop.ini
+.DS_Store
