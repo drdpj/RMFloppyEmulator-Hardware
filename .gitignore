@@ -5,6 +5,7 @@ _autosave-*
 *-save.*
 
 # KiCad backup and per-user state
+*-backups/
 *.bak
 *.sch-bak
 *.000

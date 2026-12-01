@@ -7,6 +7,13 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "RMFloppyEmu - Lite")
+		(date "2026-12-01")
+		(company "Copyright 2026 DanielJ")
+		(comment 1 "Licensed under CERN-OHL-S v2 or any later version")
+		(comment 2 "See LICENSE in the project repository")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(2 "B.Cu" signal)
