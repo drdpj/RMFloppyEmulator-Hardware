@@ -20,9 +20,10 @@ PITCH = 2.54
 PCB_W, PCB_H, PCB_T = 50.0, 86.0, 1.6
 HOLES = [(3.0, 3.0), (47.0, 3.0), (3.0, 79.08), (47.0, 79.08)]
 HOLE_D = 3.2
-LCD = dict(x=0.0, y=6.40, w=50.0, h=69.20, t=2.30)      # backlight / glass outline
+LCD = dict(x=0.0, y=6.40, w=50.0, h=69.20, t=2.40)      # backlight / glass outline
 AA = dict(x=3.40, y=9.30, w=43.20, h=57.60)              # active area
 TAPE_T = 0.50
+SD_T = 3.00                                              # SD socket height below the module PCB (caliper, 2026-12-01)
 J4_X0, J4_Y = 50.0 - 21.19 - 3 * PITCH, 3.00            # SD header pin 1 (SD_CS)
 SPACER = 2.54                                            # header plastic height
 SOCKET_H = 8.5                                           # female header socket body height on host
@@ -209,8 +210,8 @@ def model():
     aa = box(AA['x'], AA['y'], AA['x'] + AA['w'], AA['y'] + AA['h'], z_lcd1, z_lcd1 + 0.01)
     fpc = box(14.0, LCD['y'] + LCD['h'] - 4.5, 36.0, LCD['y'] + LCD['h'], z_lcd1 - 0.05, z_lcd1)
 
-    # SD card socket on the back (approximate, from drawing back view)
-    sd = box(0.9, 24.6, 19.9, 53.9, z_pcb0 - 1.8, z_pcb0)
+    # SD card socket on the back (outline from drawing back view; height measured: PCB + screen 4.5 mm, 7.5 mm overall)
+    sd = box(0.9, 24.6, 19.9, 53.9, z_pcb0 - SD_T, z_pcb0)
     # a few back-side SMD parts are omitted (all < 2.2 mm)
 
     # J2 (1x14) and J4 (1x04 SD) headers: plastic + pins (long tail toward host board)
