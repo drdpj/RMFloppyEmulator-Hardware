@@ -30,6 +30,7 @@ J4_X0, J4_Y = 50.0 - 21.19 - 3 * PITCH, 3.00            # SD header pin 1 (SD_CS
 SD_SLOT_Y0, SD_SLOT_Y1 = 26.1, 86.0 - 34.8               # front-view y of the opening
 SD_WALL = 0.30                                           # metal shell thickness (assumed)
 SD_CARD_W, SD_CARD_L, SD_CARD_T = 24.0, 32.0, 2.10       # full-size SD card
+SD_CARD_OUT = 17.7                                       # card sticks out this far beyond the PCB edge (measured)
 SD_CARD_BELOW_TOP = 6.90                                 # card bottom this far below the display's top surface (measured)
 SPACER = 2.54                                            # header plastic height
 SOCKET_H = 8.5                                           # female header socket body height on host
@@ -221,9 +222,9 @@ def model():
     # the card slot: open at the board-edge side (front-view x = 0.9), closed at the far end
     sd_cav = box(0.5, SD_SLOT_Y0, 19.9 - SD_WALL, SD_SLOT_Y1, z_pcb0 - SD_T + SD_WALL, z_pcb0 - 0.2)
     sd = sd.cut(sd_cav)
-    # a full-size card pushed home, its far end near the slot's closed end, sticking out past the board edge
+    # a full-size card sticking out SD_CARD_OUT past the board edge
     card_z0 = z_lcd1 - SD_CARD_BELOW_TOP
-    card_x1 = 19.9 - SD_WALL - 0.2
+    card_x1 = SD_CARD_L - SD_CARD_OUT
     card_yc = (SD_SLOT_Y0 + SD_SLOT_Y1) / 2
     card = box(card_x1 - SD_CARD_L, card_yc - SD_CARD_W / 2, card_x1, card_yc + SD_CARD_W / 2, card_z0, card_z0 + SD_CARD_T)
     # a few back-side SMD parts are omitted (all < 2.2 mm)
