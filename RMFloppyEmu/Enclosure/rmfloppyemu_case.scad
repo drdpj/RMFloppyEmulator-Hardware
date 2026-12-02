@@ -36,6 +36,8 @@ DIN_X = 84.8; DIN_Z = 11.59; DIN_BARREL = 14.0;                  // DIN-8 socket
 USB_X = 58.6; USB_Z = 4.0;                                       // the Pico's micro-USB, at the rear
 CARD_X0 = 63.25; CARD_X1 = 87.25; CARD_Z0 = 10.23; CARD_Z1 = 12.34;   // SD card sticking out of the front
 ENC_X = 107.25; ENC_Y = 29.0;          // EC11 shaft: between the DIN (to X 95.5) and the SW1 header (from X 119)
+ENC_HOLE = 7.4;                          // bushing hole (M7x0.75): raise for more tolerance
+ENC_LUG_W = 1.8; ENC_LUG_REACH = 4.7;    // lug slot width and reach from the shaft centre; ENC_LUG_W = 0 omits it
 ENC_BASE_X = 18.7; ENC_BASE_Y = 16.2;  // its base, kept clear below the lid
 
 // ---- the case ---------------------------------------------------------------------------------------------------
@@ -184,9 +186,9 @@ module lid() difference() {
         translate([0, 0, Z_TOP - 1.0]) linear_extrude(0.001) rr2d(WIN_X0, Y(WIN_Y1), WIN_X1, Y(WIN_Y0), 2);
         translate([0, 0, Z_TOP + 0.001]) linear_extrude(0.001) rr2d(WIN_X0 - 1.0, Y(WIN_Y1) - 1.0, WIN_X1 + 1.0, Y(WIN_Y0) + 1.0, 3);
     }
-    // the EC11: a 7.4 mm hole for its M7 bushing, and a small slot for the anti-rotation lug (towards the rear)
-    translate([ENC_X, Y(ENC_Y), Z_ROOF_B - 1]) { cylinder(d = 7.4, h = ROOF + 2);
-        translate([-0.9, 0, 0]) cube([1.8, 4.7, ROOF + 2]); }
+    // the EC11: a hole for its M7 bushing, and an optional slot for the anti-rotation lug (towards the rear)
+    translate([ENC_X, Y(ENC_Y), Z_ROOF_B - 1]) { cylinder(d = ENC_HOLE, h = ROOF + 2);
+        if (ENC_LUG_W > 0) translate([-ENC_LUG_W / 2, 0, 0]) cube([ENC_LUG_W, ENC_LUG_REACH, ROOF + 2]); }
 }
 
 // ---- output -----------------------------------------------------------------------------------------------------
