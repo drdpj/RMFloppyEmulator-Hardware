@@ -1,7 +1,7 @@
 ISO-10303-21;
 HEADER;
 FILE_DESCRIPTION(('KiCad electronic assembly'),'2;1');
-FILE_NAME('RMFloppyEmu.step','2026-12-01T11:13:53',('Pcbnew'),('Kicad'),
+FILE_NAME('RMFlopulator.step','2026-12-01T11:13:53',('Pcbnew'),('Kicad'),
   'Open CASCADE STEP processor 7.9','KiCad to STEP converter','Unknown'
   );
 FILE_SCHEMA(('AUTOMOTIVE_DESIGN { 1 0 10303 214 1 1 1 1 }'));
@@ -15,7 +15,7 @@ DATA;
 #4 = PRODUCT_DEFINITION_SHAPE('','',#5);
 #5 = PRODUCT_DEFINITION('design','',#6,#9);
 #6 = PRODUCT_DEFINITION_FORMATION('','',#7);
-#7 = PRODUCT('RMFloppyEmu 1','RMFloppyEmu 1','',(#8));
+#7 = PRODUCT('RMFlopulator 1','RMFlopulator 1','',(#8));
 #8 = PRODUCT_CONTEXT('',#2,'mechanical');
 #9 = PRODUCT_DEFINITION_CONTEXT('part definition',#2,'design');
 #10 = SHAPE_REPRESENTATION('',(#11,#15,#19,#23,#27,#31,#35,#39,#43,#47,
@@ -62146,7 +62146,7 @@ SHAPE_REPRESENTATION_RELATIONSHIP() );
 #60471 = PRODUCT_DEFINITION_SHAPE('','',#60472);
 #60472 = PRODUCT_DEFINITION('design','',#60473,#60476);
 #60473 = PRODUCT_DEFINITION_FORMATION('','',#60474);
-#60474 = PRODUCT('RMFloppyEmu_PCB','RMFloppyEmu_PCB','',(#60475));
+#60474 = PRODUCT('RMFlopulator_PCB','RMFlopulator_PCB','',(#60475));
 #60475 = PRODUCT_CONTEXT('',#2,'mechanical');
 #60476 = PRODUCT_DEFINITION_CONTEXT('part definition',#2,'design');
 #60477 = ADVANCED_BREP_SHAPE_REPRESENTATION('',(#11,#60478),#63170);

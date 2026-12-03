@@ -5,7 +5,7 @@
 	(uuid "1c542d46-f7a1-40db-bd72-9a709195c6ae")
 	(paper "A4")
 	(title_block
-		(title "RMFloppyEmu")
+		(title "RMFlopulator - Lite")
 		(date "2026-12-01")
 		(company "Copyright 2026 Daniel Jameson")
 		(comment 1 "Licensed under CERN-OHL-S v2 or any later version")
@@ -1473,6 +1473,372 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:Micro_SD_Card"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at -16.51 15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Micro_SD_Card"
+				(at 16.51 15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Footprint" ""
+				(at 29.21 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.we-online.com/components/products/datasheet/693072010801.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Micro SD Card Socket"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector SD microsd"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "microSD*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Micro_SD_Card_0_1"
+				(polyline
+					(pts
+						(xy -8.89 -11.43) (xy -8.89 8.89) (xy -1.27 8.89) (xy 2.54 12.7) (xy 3.81 12.7) (xy 3.81 11.43)
+						(xy 6.35 11.43) (xy 7.62 12.7) (xy 20.32 12.7) (xy 20.32 -11.43) (xy -8.89 -11.43)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -7.62 8.255)
+					(end -5.08 6.985)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -7.62 5.715)
+					(end -5.08 4.445)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -7.62 3.175)
+					(end -5.08 1.905)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -7.62 0.635)
+					(end -5.08 -0.635)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -7.62 -1.905)
+					(end -5.08 -3.175)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -7.62 -4.445)
+					(end -5.08 -5.715)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -7.62 -6.985)
+					(end -5.08 -8.255)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start -7.62 -9.525)
+					(end -5.08 -10.795)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 16.51 12.7) (xy 16.51 13.97) (xy -19.05 13.97) (xy -19.05 -16.51) (xy 16.51 -16.51) (xy 16.51 -11.43)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Micro_SD_Card_1_1"
+				(pin bidirectional line
+					(at -22.86 7.62 0)
+					(length 3.81)
+					(name "DAT2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -22.86 5.08 0)
+					(length 3.81)
+					(name "DAT3/CD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -22.86 2.54 0)
+					(length 3.81)
+					(name "CMD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -22.86 0 0)
+					(length 3.81)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -22.86 -2.54 0)
+					(length 3.81)
+					(name "CLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -22.86 -5.08 0)
+					(length 3.81)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -22.86 -7.62 0)
+					(length 3.81)
+					(name "DAT0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -22.86 -10.16 0)
+					(length 3.81)
+					(name "DAT1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 20.32 -15.24 180)
+					(length 3.81)
+					(name "SHIELD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "SH"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C_Small"
 			(pin_numbers
 				(hide yes)
@@ -1795,20 +2161,159 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:RotaryEncoder_Switch"
+		(symbol "Device:R_Small"
 			(pin_numbers
 				(hide yes)
 			)
 			(pin_names
-				(offset 0)
+				(offset 0.254)
+				(hide yes)
 			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "SW1"
-				(at 0 9.2245 0)
+			(property "Reference" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.016 1.016)
+					)
+				)
+			)
+			(property "Value" "R_Small"
+				(at 1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor, small symbol"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Small_0_1"
+				(rectangle
+					(start -0.762 1.778)
+					(end 0.762 -1.778)
+					(stroke
+						(width 0.2032)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Small_1_1"
+				(pin passive line
+					(at 0 2.54 270)
+					(length 0.762)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -2.54 90)
+					(length 0.762)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:RotaryEncoder_Switch"
+			(pin_names
+				(offset 0.254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "SW"
+				(at 0 6.604 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1818,7 +2323,7 @@
 				)
 			)
 			(property "Value" "RotaryEncoder_Switch"
-				(at 0 6.8002 0)
+				(at 0 -6.604 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -1827,7 +2332,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
+			(property "Footprint" ""
 				(at -3.81 4.064 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2118,7 +2623,7 @@
 							)
 						)
 					)
-					(number "1"
+					(number "A"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2136,7 +2641,7 @@
 							)
 						)
 					)
-					(number "2"
+					(number "B"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2154,7 +2659,7 @@
 							)
 						)
 					)
-					(number "3"
+					(number "C"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2172,7 +2677,7 @@
 							)
 						)
 					)
-					(number "4"
+					(number "S1"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2190,7 +2695,7 @@
 							)
 						)
 					)
-					(number "5"
+					(number "S2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -4301,105 +4806,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Mechanical:MountingHole"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom no)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "H"
-				(at 0 5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "MountingHole"
-				(at 0 3.175 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Mounting Hole without connection"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "mounting hole"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "MountingHole*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "MountingHole_0_1"
-				(circle
-					(center 0 0)
-					(radius 1.27)
-					(stroke
-						(width 1.27)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:+3V3"
 			(power global)
 			(pin_numbers
@@ -4951,10 +5357,28 @@
 		(uuid "cce5b369-fd0e-4f0f-8955-eeb530134a96")
 	)
 	(junction
+		(at 138.43 173.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "08b50bf0-e2ff-41d2-8117-28ebe6954cb6")
+	)
+	(junction
 		(at 127 173.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2e272353-9612-4ad0-ae46-5197f47241da")
+	)
+	(junction
+		(at 124.46 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6da3eba7-c5ea-456e-9962-3a15e807f806")
+	)
+	(junction
+		(at 116.84 109.22)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8f9d7ffb-724d-4da3-873a-12aefd82d520")
 	)
 	(junction
 		(at 127 179.07)
@@ -4962,8 +5386,32 @@
 		(color 0 0 0 0)
 		(uuid "a8060ebc-d801-4a4b-8f7d-83db9ffcf51c")
 	)
+	(junction
+		(at 148.59 173.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bb637139-a118-4e31-a0a2-51537e1bbf5a")
+	)
+	(junction
+		(at 124.46 152.4)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cbb2dcdf-e8c8-416d-805c-2ee2b4456825")
+	)
+	(junction
+		(at 148.59 179.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d14c7e58-4bde-4c72-8423-cf4121bb3911")
+	)
+	(junction
+		(at 138.43 179.07)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d2d28a18-9ef9-4643-86d5-b958e4412862")
+	)
 	(no_connect
-		(at 162.56 81.28)
+		(at 172.72 50.8)
 		(uuid "18a277ca-a042-48d7-8c57-3c14d9e971f6")
 	)
 	(no_connect
@@ -4971,11 +5419,11 @@
 		(uuid "19f6216b-cf3d-46f0-8606-f486039b9705")
 	)
 	(no_connect
-		(at 162.56 83.82)
+		(at 172.72 53.34)
 		(uuid "2aa3eb18-f790-498c-9c44-70b02e6dcc28")
 	)
 	(no_connect
-		(at 162.56 76.2)
+		(at 172.72 45.72)
 		(uuid "5fd93355-4c20-4946-8603-0bf2143fb140")
 	)
 	(no_connect
@@ -5011,11 +5459,11 @@
 		(uuid "9496b9fb-a8a0-463b-a4a7-f9fb737a5e6a")
 	)
 	(no_connect
-		(at 162.56 86.36)
+		(at 172.72 55.88)
 		(uuid "a92b7fca-39ae-49e5-97e4-782cddcdd466")
 	)
 	(no_connect
-		(at 162.56 78.74)
+		(at 172.72 48.26)
 		(uuid "d1344ccb-ddc8-4a8a-93b7-38073af133d0")
 	)
 	(no_connect
@@ -5038,7 +5486,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 78.74) (xy 127 78.74)
+			(xy 125.73 48.26) (xy 137.16 48.26)
 		)
 		(stroke
 			(width 0)
@@ -5098,6 +5546,26 @@
 	)
 	(wire
 		(pts
+			(xy 116.84 129.54) (xy 132.08 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "28592494-f01e-4aa5-b2a1-b86b5fc7319c")
+	)
+	(wire
+		(pts
+			(xy 120.65 134.62) (xy 132.08 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d746009-25e8-43c2-ab2b-6772b6f2d957")
+	)
+	(wire
+		(pts
 			(xy 36.83 36.83) (xy 36.83 35.56)
 		)
 		(stroke
@@ -5108,6 +5576,46 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 137.16) (xy 132.08 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "409610b3-b1ee-4a2e-a717-12f95e06712c")
+	)
+	(wire
+		(pts
+			(xy 124.46 152.4) (xy 132.08 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44e58e21-2b14-49a8-9887-746544ff2f86")
+	)
+	(wire
+		(pts
+			(xy 124.46 109.22) (xy 132.08 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a06703e-434c-4756-8e2d-2ce2821e8439")
+	)
+	(wire
+		(pts
+			(xy 148.59 173.99) (xy 158.75 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a098490-bd85-4cf6-bc78-be2b30e9e1fc")
+	)
+	(wire
+		(pts
 			(xy 88.9 41.91) (xy 88.9 43.18)
 		)
 		(stroke
@@ -5115,6 +5623,16 @@
 			(type default)
 		)
 		(uuid "4ed29848-9480-43b2-b7bc-409b4f4be943")
+	)
+	(wire
+		(pts
+			(xy 116.84 147.32) (xy 116.84 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51479c10-ecaf-41de-b7b9-3929fca3250b")
 	)
 	(wire
 		(pts
@@ -5158,6 +5676,16 @@
 	)
 	(wire
 		(pts
+			(xy 116.84 152.4) (xy 124.46 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5eaef0c8-2761-4ae4-9192-b163639bd9b1")
+	)
+	(wire
+		(pts
 			(xy 88.9 53.34) (xy 106.68 53.34)
 		)
 		(stroke
@@ -5165,6 +5693,26 @@
 			(type default)
 		)
 		(uuid "6814d8d6-3426-4929-8373-249f763cb3df")
+	)
+	(wire
+		(pts
+			(xy 132.08 124.46) (xy 124.46 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72ec5fe4-d836-4569-8786-ca2fe1a90798")
+	)
+	(wire
+		(pts
+			(xy 116.84 109.22) (xy 124.46 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "793f3726-1ab1-4caa-8c09-b6cb5844e598")
 	)
 	(wire
 		(pts
@@ -5205,6 +5753,16 @@
 			(type default)
 		)
 		(uuid "973cc4e5-f3a4-4b94-8d73-f58db7b074b4")
+	)
+	(wire
+		(pts
+			(xy 116.84 109.22) (xy 116.84 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c237148-c26b-4aa8-a561-b49b20b2c8e4")
 	)
 	(wire
 		(pts
@@ -5268,6 +5826,16 @@
 	)
 	(wire
 		(pts
+			(xy 138.43 179.07) (xy 148.59 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3d12618-cf0a-4c90-bcb2-53bef868475a")
+	)
+	(wire
+		(pts
 			(xy 36.83 120.65) (xy 36.83 121.92)
 		)
 		(stroke
@@ -5275,6 +5843,16 @@
 			(type default)
 		)
 		(uuid "b6a9c217-a5cd-41b8-aaee-cb3117533406")
+	)
+	(wire
+		(pts
+			(xy 132.08 114.3) (xy 132.08 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bc6825f7-46fd-459c-b259-9fa2ff551648")
 	)
 	(wire
 		(pts
@@ -5318,6 +5896,16 @@
 	)
 	(wire
 		(pts
+			(xy 148.59 179.07) (xy 158.75 179.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3aad0e2-0448-46d5-8c46-8ea6765dc7b2")
+	)
+	(wire
+		(pts
 			(xy 232.41 144.78) (xy 241.3 144.78)
 		)
 		(stroke
@@ -5328,7 +5916,7 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 123.19) (xy 135.89 123.19)
+			(xy 134.62 92.71) (xy 146.05 92.71)
 		)
 		(stroke
 			(width 0)
@@ -5338,7 +5926,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 76.2) (xy 127 76.2)
+			(xy 133.35 45.72) (xy 137.16 45.72)
 		)
 		(stroke
 			(width 0)
@@ -5408,6 +5996,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 147.32) (xy 124.46 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f10ba3d2-1dd0-4649-a5cb-534d4b8ce4d2")
+	)
+	(wire
+		(pts
 			(xy 83.82 127) (xy 88.9 127)
 		)
 		(stroke
@@ -5418,6 +6016,26 @@
 	)
 	(wire
 		(pts
+			(xy 138.43 173.99) (xy 148.59 173.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f796eba8-be90-4cca-ba24-87cf3dc62682")
+	)
+	(wire
+		(pts
+			(xy 124.46 124.46) (xy 124.46 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f85143f6-1790-4e67-9504-f001bc1aa9af")
+	)
+	(wire
+		(pts
 			(xy 83.82 114.3) (xy 88.9 114.3)
 		)
 		(stroke
@@ -5425,6 +6043,16 @@
 			(type default)
 		)
 		(uuid "f8c0cafb-5a7b-42a7-9ba6-126538c9fa60")
+	)
+	(wire
+		(pts
+			(xy 132.08 139.7) (xy 132.08 147.32)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc675da8-42b9-43c0-8fe7-fea966381fa0")
 	)
 	(label "CTS"
 		(at 241.3 142.24 180)
@@ -5497,7 +6125,7 @@
 		(uuid "0ff0da07-45a9-4ebb-b9c8-3dba77a5e767")
 	)
 	(label "TFT_MISO"
-		(at 127 96.52 180)
+		(at 137.16 66.04 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5537,7 +6165,7 @@
 		(uuid "185bb4eb-581e-4cdd-8f5c-24e142aa6c29")
 	)
 	(label "TFT_MOSI"
-		(at 127 91.44 180)
+		(at 137.16 60.96 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5587,7 +6215,7 @@
 		(uuid "1fb5f0b0-f735-4f3b-a807-3904febdc21f")
 	)
 	(label "TFT_LED"
-		(at 127 99.06 180)
+		(at 137.16 68.58 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5597,7 +6225,7 @@
 		(uuid "32f7d168-78ff-4f14-9c8a-96cbf43d99a2")
 	)
 	(label "TFT_CS"
-		(at 127 83.82 180)
+		(at 137.16 53.34 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5626,8 +6254,18 @@
 		)
 		(uuid "3b3a84f5-92f8-481b-98ac-bd59038de2c6")
 	)
+	(label "SD_CS"
+		(at 125.73 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "43ac30df-bac8-4e51-bda6-843339aec1e8")
+	)
 	(label "SD_MISO"
-		(at 162.56 96.52 0)
+		(at 172.72 66.04 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5726,6 +6364,16 @@
 		)
 		(uuid "6a92a6f9-5079-4503-ad1f-c8406ad2d90a")
 	)
+	(label "SD_MOSI"
+		(at 132.08 127 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6d94ca9f-4e18-4f15-9d30-1498a8778545")
+	)
 	(label "DBG_RX"
 		(at 214.63 50.8 180)
 		(effects
@@ -5737,7 +6385,7 @@
 		(uuid "6ff2990d-225c-4a2c-9e37-8ba530f49792")
 	)
 	(label "TFT_RESET"
-		(at 127 86.36 180)
+		(at 137.16 55.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5747,7 +6395,7 @@
 		(uuid "74798fac-4b26-4e65-8c05-ff531660d66e")
 	)
 	(label "SD_MOSI"
-		(at 162.56 93.98 0)
+		(at 172.72 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5825,6 +6473,16 @@
 			(justify right bottom)
 		)
 		(uuid "8464a8f1-fd87-498b-8511-a5b664613897")
+	)
+	(label "SD_SCK"
+		(at 132.08 132.08 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "880df2c8-731a-4075-8b6b-f146131e55fc")
 	)
 	(label "480Z_CTS"
 		(at 214.63 63.5 180)
@@ -5916,16 +6574,6 @@
 		)
 		(uuid "a9efe312-2786-4bd3-afd4-b9468e0d8dfc")
 	)
-	(label "5Vin"
-		(at 229.87 113.03 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b38b4c56-c690-4a64-9ecf-a0f243f2ed0f")
-	)
 	(label "OLED_SCL"
 		(at 214.63 76.2 180)
 		(effects
@@ -5967,7 +6615,7 @@
 		(uuid "c230f286-46cf-4f11-94cf-02fba103f7f2")
 	)
 	(label "TFT_DC"
-		(at 127 88.9 180)
+		(at 137.16 58.42 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5977,7 +6625,7 @@
 		(uuid "c3fc7532-7302-4d75-9a0f-368f70d49319")
 	)
 	(label "TFT_SCK"
-		(at 127 93.98 180)
+		(at 137.16 63.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5987,7 +6635,7 @@
 		(uuid "ceb6176d-37ac-444d-b7e4-7188880bb21c")
 	)
 	(label "ROT_SW"
-		(at 151.13 120.65 0)
+		(at 161.29 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6017,7 +6665,7 @@
 		(uuid "d4632f5d-83fe-4793-a298-1cb25923bd8e")
 	)
 	(label "SD_SCK"
-		(at 162.56 99.06 0)
+		(at 172.72 68.58 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6025,6 +6673,16 @@
 			(justify left bottom)
 		)
 		(uuid "d6d6618b-3b5e-4a1b-b06d-1cc433de3437")
+	)
+	(label "SD_MISO"
+		(at 124.46 137.16 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d97979f4-e7a3-43a0-9964-e83f96e0af10")
 	)
 	(label "TFT_RESET"
 		(at 260.35 63.5 0)
@@ -6037,7 +6695,7 @@
 		(uuid "dd6be42d-e50a-4d94-af7b-1b6250971c63")
 	)
 	(label "ROT_B"
-		(at 135.89 125.73 180)
+		(at 146.05 95.25 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6067,7 +6725,7 @@
 		(uuid "e60ab7bf-69ac-46de-b428-5e84c0cc9015")
 	)
 	(label "SD_CS"
-		(at 162.56 91.44 0)
+		(at 172.72 60.96 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6107,7 +6765,7 @@
 		(uuid "f60dc828-2f03-4a89-99d3-f10bc7a38c43")
 	)
 	(label "ROT_A"
-		(at 135.89 120.65 180)
+		(at 146.05 90.17 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6135,82 +6793,6 @@
 			(justify left bottom)
 		)
 		(uuid "fc01a7d9-04f4-40af-b643-861a0276fff2")
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 143.51 135.89 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "09be2942-d304-4279-a7f7-4dd74d63fb10")
-		(property "Reference" "H3"
-			(at 146.05 134.6778 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 146.05 137.1021 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965"
-			(at 143.51 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 143.51 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 143.51 135.89 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "RMFloppyEmu"
-				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
-					(reference "H3")
-					(unit 1)
-				)
-			)
-		)
 	)
 	(symbol
 		(lib_id "Device:C_Small")
@@ -6286,7 +6868,7 @@
 			(uuid "b96e2794-372c-4b46-b27b-05257957d80d")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "C1")
 					(unit 1)
@@ -6364,9 +6946,91 @@
 			(uuid "2d53c2da-5653-4a0d-a952-8438e0b4f823")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 124.46 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "146c10d0-6b7d-4a37-a23e-a29fbe3daeb4")
+		(property "Reference" "R2"
+			(at 125.9586 110.5478 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 125.9586 112.7677 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 124.46 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 124.46 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c0f95e9d-a761-4bb0-92e5-f91fc1272ce1")
+		)
+		(pin "2"
+			(uuid "e0ca930b-3955-44e5-904f-55afa62afb28")
+		)
+		(instances
+			(project "RMFlopulator"
+				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
+					(reference "R2")
 					(unit 1)
 				)
 			)
@@ -6458,7 +7122,7 @@
 			(uuid "02334784-12b3-48dd-ae6e-1efbab921c5c")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "J1")
 					(unit 1)
@@ -6555,7 +7219,7 @@
 			(uuid "f1c710e2-2fbc-4a9c-b832-53fc24fcb8a8")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "J2")
 					(unit 1)
@@ -6637,7 +7301,7 @@
 			(uuid "64092fd8-8d84-462a-9d46-0310d7c61d98")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "C8")
 					(unit 1)
@@ -6715,7 +7379,7 @@
 			(uuid "9b04b405-e46b-40ac-9e14-d0dd60bc695f")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR015")
 					(unit 1)
@@ -6797,7 +7461,7 @@
 			(uuid "71ba7202-9569-4d3e-a97d-a231d6dd7c20")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "C5")
 					(unit 1)
@@ -6875,7 +7539,7 @@
 			(uuid "c308e40d-502e-48d8-be5e-7d30a56d1f3d")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR027")
 					(unit 1)
@@ -6953,7 +7617,7 @@
 			(uuid "fc198d81-2dc8-4631-b9ed-258c5a37677c")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR04")
 					(unit 1)
@@ -7031,7 +7695,7 @@
 			(uuid "25f6a910-024b-47c4-8318-9e11ae3240f0")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR023")
 					(unit 1)
@@ -7109,7 +7773,7 @@
 			(uuid "45206d9e-527a-4164-b988-7ed91f40e50a")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR024")
 					(unit 1)
@@ -7234,7 +7898,7 @@
 			(uuid "281e05f7-7a08-41f8-92dc-53300a186014")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "U3")
 					(unit 1)
@@ -7316,7 +7980,7 @@
 			(uuid "807ed265-a74d-4a6d-9990-6df4f0a7e162")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "C4")
 					(unit 1)
@@ -7326,7 +7990,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 123.19 76.2 0)
+		(at 133.35 45.72 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7337,7 +8001,7 @@
 		(fields_autoplaced yes)
 		(uuid "3d359c1d-a55a-4d09-9d56-37263988ebb2")
 		(property "Reference" "#PWR016"
-			(at 123.19 80.01 0)
+			(at 133.35 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7348,7 +8012,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 123.19 72.0669 0)
+			(at 133.35 41.5869 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7358,7 +8022,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 123.19 76.2 0)
+			(at 133.35 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7369,7 +8033,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 76.2 0)
+			(at 133.35 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7380,7 +8044,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 123.19 76.2 0)
+			(at 133.35 45.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7394,7 +8058,7 @@
 			(uuid "e281b00c-ebe9-4e7c-bd34-763f698c9301")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR016")
 					(unit 1)
@@ -7403,84 +8067,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 143.51 140.97 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "4faa4ce0-0c29-499d-b6e0-76b56df4bbf8")
-		(property "Reference" "H4"
-			(at 146.05 139.7578 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 146.05 142.1821 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965"
-			(at 143.51 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 143.51 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 143.51 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "RMFloppyEmu"
-				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
-					(reference "H4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "MSP2806:MSP2806_2.8in_TFT_SPI")
-		(at 144.78 86.36 0)
+		(at 154.94 55.88 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7491,7 +8079,7 @@
 		(fields_autoplaced yes)
 		(uuid "50c4f5c3-3c3b-4c50-8d72-1b2621b3fabd")
 		(property "Reference" "DS1"
-			(at 144.78 69.5155 0)
+			(at 154.94 39.0355 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7501,7 +8089,7 @@
 			)
 		)
 		(property "Value" "MSP2806_2.8in_TFT_SPI"
-			(at 144.78 71.9398 0)
+			(at 154.94 41.4598 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7511,7 +8099,7 @@
 			)
 		)
 		(property "Footprint" "MSP2806:MSP2806_2.8in_TFT_SPI"
-			(at 144.78 105.41 0)
+			(at 154.94 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7522,7 +8110,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcdwiki.com/2.8inch_SPI_Module_ILI9341_SKU:MSP2807"
-			(at 144.78 107.95 0)
+			(at 154.94 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7533,7 +8121,7 @@
 			)
 		)
 		(property "Description" "2.8in 240x320 TFT module, ILI9341 4-wire SPI, XPT2046 resistive touch, SD card socket"
-			(at 144.78 110.49 0)
+			(at 154.94 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7598,7 +8186,7 @@
 			(uuid "84c28e20-873b-47dd-82e6-953f280fa3d9")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "DS1")
 					(unit 1)
@@ -7676,7 +8264,7 @@
 			(uuid "9fde6ce2-fa63-43f8-9005-c33cebcc249f")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR011")
 					(unit 1)
@@ -7754,7 +8342,7 @@
 			(uuid "63a3b188-9f4d-4d9d-8390-3b88c8d37a1e")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR014")
 					(unit 1)
@@ -7763,8 +8351,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 115.57 78.74 0)
+		(lib_id "Device:C_Small")
+		(at 148.59 176.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7773,30 +8361,31 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "6139c80a-e2f0-4881-8c24-731de553c3cf")
-		(property "Reference" "#PWR010"
-			(at 115.57 85.09 0)
-			(hide yes)
+		(uuid "574502ca-095a-49c7-a2ae-5dbe1c841fb7")
+		(property "Reference" "C11"
+			(at 150.9014 175.3178 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Value" "GND"
-			(at 115.57 82.8731 0)
+		(property "Value" "0.1uF"
+			(at 150.9014 177.7421 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
-		(property "Footprint" ""
-			(at 115.57 78.74 0)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 148.59 176.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7807,7 +8396,189 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 115.57 78.74 0)
+			(at 148.59 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 148.59 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "350b676a-0a4d-4183-a22b-2a914beb3fe8")
+		)
+		(pin "2"
+			(uuid "c60561d0-c873-4d5b-9676-81b9b0de9dba")
+		)
+		(instances
+			(project "RMFlopulator"
+				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
+					(reference "C11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Micro_SD_Card")
+		(at 154.94 129.54 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5b7a444f-4293-4ce3-b811-fb95faa4565a")
+		(property "Reference" "J4"
+			(at 155.575 111.4255 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Micro_SD_Card"
+			(at 155.575 113.8498 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 184.15 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.we-online.com/components/products/datasheet/693072010801.pdf"
+			(at 154.94 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Micro SD Card Socket"
+			(at 154.94 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6fffbdc4-a58a-49ce-8cc5-3e4a17bd3176")
+		)
+		(pin "3"
+			(uuid "e87742e8-1a93-4d48-9641-ab5ba29f3556")
+		)
+		(pin "4"
+			(uuid "d8c4bd76-ce19-427b-9e07-22be6023097e")
+		)
+		(pin "2"
+			(uuid "6afdb392-875a-4612-aa99-e28c9880e499")
+		)
+		(pin "8"
+			(uuid "2bc3feae-0d5f-4a1d-a167-bdb6009657c0")
+		)
+		(pin "5"
+			(uuid "a39d2992-f2ec-4397-aaf9-34dbfc7216b6")
+		)
+		(pin "7"
+			(uuid "15401bcb-485c-4df4-b97f-1286b4fc836c")
+		)
+		(pin "6"
+			(uuid "c08eca00-11cd-47b9-900e-bab7899decc2")
+		)
+		(pin "SH"
+			(uuid "462cd469-d415-45d6-ade8-e899cd559c4b")
+		)
+		(instances
+			(project "RMFlopulator"
+				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 125.73 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6139c80a-e2f0-4881-8c24-731de553c3cf")
+		(property "Reference" "#PWR010"
+			(at 125.73 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 125.73 52.3931 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 125.73 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 125.73 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7818,7 +8589,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 115.57 78.74 0)
+			(at 125.73 48.26 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7832,7 +8603,7 @@
 			(uuid "fb44c470-75b3-4e81-8126-ffd0c2dc48b5")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR010")
 					(unit 1)
@@ -8037,7 +8808,7 @@
 			(uuid "ebe23a6c-45a1-4db2-a2ff-21f91f4e688b")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "A1")
 					(unit 1)
@@ -8119,7 +8890,7 @@
 			(uuid "8ed26514-b468-4b20-ad27-12984360d0ed")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "C10")
 					(unit 1)
@@ -8197,7 +8968,7 @@
 			(uuid "597bfeee-dae1-491a-8204-49c80a9a4ad5")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR01")
 					(unit 1)
@@ -8275,7 +9046,7 @@
 			(uuid "46e3da8b-e9a7-402b-a5e9-4645da159afd")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR013")
 					(unit 1)
@@ -8353,9 +9124,91 @@
 			(uuid "e25e656f-5871-4369-88a0-4263d32b1fce")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR05")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 132.08 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7310f312-b178-4b1a-944b-ce99d7b5aa9f")
+		(property "Reference" "R3"
+			(at 133.5786 148.6478 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 133.5786 150.8677 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 132.08 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 132.08 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "82f3741f-a889-41b6-943e-951c40c4c685")
+		)
+		(pin "2"
+			(uuid "f07f2ca7-a8e2-46a9-a21f-d603e05abfce")
+		)
+		(instances
+			(project "RMFlopulator"
+				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -8431,7 +9284,7 @@
 			(uuid "847e51f7-d9f7-47fe-8477-d8e95a4f5c7b")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR022")
 					(unit 1)
@@ -8509,7 +9362,7 @@
 			(uuid "32d5d99b-1e2d-4dac-bb3f-263de1b01f4f")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR03")
 					(unit 1)
@@ -8519,7 +9372,7 @@
 	)
 	(symbol
 		(lib_id "Device:RotaryEncoder_Switch")
-		(at 143.51 123.19 0)
+		(at 153.67 92.71 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8530,7 +9383,7 @@
 		(fields_autoplaced yes)
 		(uuid "7db1dcb9-cee8-4afe-b514-c6fd6ea82c4c")
 		(property "Reference" "SW1"
-			(at 143.51 113.9655 0)
+			(at 153.67 83.4855 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8540,7 +9393,7 @@
 			)
 		)
 		(property "Value" "RotaryEncoder_Switch"
-			(at 143.51 116.3898 0)
+			(at 153.67 85.9098 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8550,7 +9403,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical"
-			(at 139.7 119.126 0)
+			(at 149.86 88.646 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8561,7 +9414,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 143.51 116.586 0)
+			(at 153.67 86.106 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8572,7 +9425,7 @@
 			)
 		)
 		(property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch"
-			(at 143.51 123.19 0)
+			(at 153.67 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8582,23 +9435,23 @@
 				)
 			)
 		)
-		(pin "5"
+		(pin "S1"
 			(uuid "b2272956-fdac-416b-b351-fe3a510812e9")
 		)
-		(pin "4"
+		(pin "A"
 			(uuid "e16eb245-cade-4c7d-b58e-30faae1b09f1")
 		)
-		(pin "2"
+		(pin "B"
 			(uuid "ced8a15c-d545-4d79-8ec8-e5142dfca795")
 		)
-		(pin "3"
+		(pin "C"
 			(uuid "98991f33-e5cb-4961-a832-87cb3fbb26d3")
 		)
-		(pin "1"
+		(pin "S2"
 			(uuid "813fd3c5-9e74-400f-9ec7-88428cca67f6")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "SW1")
 					(unit 1)
@@ -8698,85 +9551,9 @@
 			(uuid "f6442c4a-0936-444c-baf8-b91da5609602")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "J5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 121.92 140.97 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "816a25f7-2a2b-42cb-84da-faf40c04d018")
-		(property "Reference" "H2"
-			(at 124.46 139.7578 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "MountingHole"
-			(at 124.46 142.1821 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965"
-			(at 121.92 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 121.92 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Mounting Hole without connection"
-			(at 121.92 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(instances
-			(project "RMFloppyEmu"
-				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
-					(reference "H2")
 					(unit 1)
 				)
 			)
@@ -8852,9 +9629,87 @@
 			(uuid "db42ffef-cb35-4b50-9000-73a467df23d8")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 116.84 109.22 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "87854cb4-3fd7-4c3c-81dd-e6dcd01d41fd")
+		(property "Reference" "#PWR06"
+			(at 116.84 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 116.84 105.0869 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 116.84 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 116.84 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 116.84 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "af852391-7b17-4848-b212-6b9819fab94f")
+		)
+		(instances
+			(project "RMFlopulator"
+				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
+					(reference "#PWR06")
 					(unit 1)
 				)
 			)
@@ -8940,7 +9795,7 @@
 			(uuid "31030840-1bdc-498f-b260-ab406f8befaa")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "J3")
 					(unit 1)
@@ -9018,7 +9873,7 @@
 			(uuid "31c4b9e1-42ea-444e-a520-6d24ba100bd2")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR02")
 					(unit 1)
@@ -9100,7 +9955,7 @@
 			(uuid "2c82a35a-06e4-4052-9530-fb8e8932a13d")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "C6")
 					(unit 1)
@@ -9182,7 +10037,7 @@
 			(uuid "3a2a19da-10c4-4b75-b0a8-ee920f3f3958")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "C9")
 					(unit 1)
@@ -9192,7 +10047,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 124.46 123.19 0)
+		(at 134.62 92.71 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9203,7 +10058,7 @@
 		(fields_autoplaced yes)
 		(uuid "901d7e0f-78d1-4971-94b6-74d2d5346496")
 		(property "Reference" "#PWR026"
-			(at 124.46 129.54 0)
+			(at 134.62 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9214,7 +10069,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 124.46 127.3231 0)
+			(at 134.62 96.8431 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9224,7 +10079,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 124.46 123.19 0)
+			(at 134.62 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9235,7 +10090,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 123.19 0)
+			(at 134.62 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9246,7 +10101,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 124.46 123.19 0)
+			(at 134.62 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9260,7 +10115,7 @@
 			(uuid "40487053-31fe-45c3-8202-f3da3c84cb7d")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR026")
 					(unit 1)
@@ -9338,7 +10193,7 @@
 			(uuid "d1b5a079-0020-472b-b48c-be6c19c13eb6")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR021")
 					(unit 1)
@@ -9420,9 +10275,91 @@
 			(uuid "9d1b79ec-4c63-49aa-a5d9-4230e43b08f9")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 132.08 111.76 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a5ab42f7-9576-4bc5-8a1f-6babcdd1a5a2")
+		(property "Reference" "R1"
+			(at 133.5786 110.5478 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 133.5786 112.7677 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 132.08 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 132.08 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ad9c7f86-6245-452e-a17e-f155e3ed9b42")
+		)
+		(pin "2"
+			(uuid "22ca23e5-f463-41e9-a3c2-ca48b8ad882f")
+		)
+		(instances
+			(project "RMFlopulator"
+				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -9502,7 +10439,7 @@
 			(uuid "de71aa5d-3a91-4c18-8072-deb8341dca17")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "C2")
 					(unit 1)
@@ -9512,7 +10449,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 151.13 125.73 0)
+		(at 161.29 95.25 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9523,7 +10460,7 @@
 		(fields_autoplaced yes)
 		(uuid "b74224cc-ca45-4b9f-af76-46ddd7738bf1")
 		(property "Reference" "#PWR025"
-			(at 151.13 132.08 0)
+			(at 161.29 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9534,7 +10471,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 151.13 129.8631 0)
+			(at 161.29 99.3831 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9544,7 +10481,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 151.13 125.73 0)
+			(at 161.29 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9555,7 +10492,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.13 125.73 0)
+			(at 161.29 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9566,7 +10503,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 151.13 125.73 0)
+			(at 161.29 95.25 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9580,7 +10517,7 @@
 			(uuid "89f0196d-785f-4e27-be7b-d77196f1e39d")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR025")
 					(unit 1)
@@ -9658,7 +10595,7 @@
 			(uuid "17556f8c-994a-4602-853c-7dab4d5c60f2")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR09")
 					(unit 1)
@@ -9783,7 +10720,7 @@
 			(uuid "19fe4c7a-2898-4ec1-a064-a0a5059aecac")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "U2")
 					(unit 1)
@@ -9792,41 +10729,40 @@
 		)
 	)
 	(symbol
-		(lib_id "Mechanical:MountingHole")
-		(at 121.92 135.89 0)
+		(lib_id "power:+3V3")
+		(at 116.84 147.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "c90dce79-edd4-4db0-b66e-ccd63c97ce04")
-		(property "Reference" "H1"
-			(at 124.46 134.6778 0)
+		(uuid "c38800ec-c54a-4ec3-94bb-60bc4f88ae88")
+		(property "Reference" "#PWR020"
+			(at 116.84 151.13 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Value" "MountingHole"
-			(at 124.46 137.1021 0)
+		(property "Value" "+3V3"
+			(at 116.84 143.1869 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3_DIN965"
-			(at 121.92 135.89 0)
+		(property "Footprint" ""
+			(at 116.84 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9837,7 +10773,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 135.89 0)
+			(at 116.84 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9847,8 +10783,8 @@
 				)
 			)
 		)
-		(property "Description" "Mounting Hole without connection"
-			(at 121.92 135.89 0)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 116.84 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9857,11 +10793,14 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(pin "1"
+			(uuid "97bc1a2d-8991-47c2-8c36-8b6f54103728")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
-					(reference "H1")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -9937,9 +10876,169 @@
 			(uuid "7969c077-91c8-4372-b0cf-900aed6dfe70")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR029")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 120.65 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d25f5389-5f37-47e7-acd8-38610ec5b4c6")
+		(property "Reference" "#PWR017"
+			(at 120.65 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 120.65 138.7531 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 120.65 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 120.65 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 120.65 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "afef52ac-b578-4714-859a-4dcf8a8f9051")
+		)
+		(instances
+			(project "RMFlopulator"
+				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
+					(reference "#PWR017")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Small")
+		(at 124.46 149.86 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d3c0f22a-5b27-4844-b266-a8ca7da69ac3")
+		(property "Reference" "R4"
+			(at 125.9586 148.6478 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 125.9586 150.8677 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder"
+			(at 124.46 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 124.46 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 124.46 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "169ed611-9014-478c-969d-2fe6b424fddd")
+		)
+		(pin "2"
+			(uuid "07a580a9-6c33-4554-845e-b9c1cff0264f")
+		)
+		(instances
+			(project "RMFlopulator"
+				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -10015,9 +11114,169 @@
 			(uuid "f99c89ab-0671-4f2c-81ef-74c0f7f49534")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#FLG01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 175.26 144.78 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e32daf03-04b3-47b4-b3a3-2811b474b107")
+		(property "Reference" "#PWR028"
+			(at 175.26 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 175.26 148.9131 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 175.26 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 175.26 144.78 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d83f30bf-732e-4c7c-91d7-47fdc9429505")
+		)
+		(instances
+			(project "RMFlopulator"
+				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
+					(reference "#PWR028")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Small")
+		(at 158.75 176.53 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e3a72bbf-32af-4ed7-b76b-642df9a1d164")
+		(property "Reference" "C12"
+			(at 161.0614 175.3178 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10uF"
+			(at 161.0614 177.7421 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 158.75 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 158.75 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor, small symbol"
+			(at 158.75 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4a654033-27e5-40c8-8aa8-fa03421aef7f")
+		)
+		(pin "2"
+			(uuid "7a96d745-7130-40cf-b26e-7d454217c800")
+		)
+		(instances
+			(project "RMFlopulator"
+				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -10095,7 +11354,7 @@
 			(uuid "dc6f13e3-509d-4aa5-9264-d5590dc0206b")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "D1")
 					(unit 1)
@@ -10173,7 +11432,7 @@
 			(uuid "69e3a6f3-649a-45e6-973a-b748e5299e57")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR019")
 					(unit 1)
@@ -10255,7 +11514,7 @@
 			(uuid "d6087d24-9b33-40ae-9715-5e06322317ac")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "C3")
 					(unit 1)
@@ -10333,7 +11592,7 @@
 			(uuid "3dbb4a76-2354-42f6-bc77-7ae1151cbe92")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR012")
 					(unit 1)
@@ -10411,7 +11670,7 @@
 			(uuid "45078ff8-29f7-4a16-87ba-58b4a9f88022")
 		)
 		(instances
-			(project "RMFloppyEmu"
+			(project "RMFlopulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR07")
 					(unit 1)
