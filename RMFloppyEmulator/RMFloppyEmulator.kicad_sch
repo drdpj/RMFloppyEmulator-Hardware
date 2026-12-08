@@ -5,7 +5,7 @@
 	(uuid "1c542d46-f7a1-40db-bd72-9a709195c6ae")
 	(paper "A4")
 	(title_block
-		(title "RMFlopulator")
+		(title "RMFloppyEmulator")
 		(date "2026-12-01")
 		(company "Copyright 2026 Daniel Jameson")
 		(comment 1 "Licensed under CERN-OHL-S v2 or any later version")
@@ -6204,7 +6204,7 @@
 			)
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "H3")
 					(unit 1)
@@ -6286,7 +6286,7 @@
 			(uuid "b96e2794-372c-4b46-b27b-05257957d80d")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "C1")
 					(unit 1)
@@ -6364,7 +6364,7 @@
 			(uuid "2d53c2da-5653-4a0d-a952-8438e0b4f823")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR08")
 					(unit 1)
@@ -6458,7 +6458,7 @@
 			(uuid "02334784-12b3-48dd-ae6e-1efbab921c5c")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "J1")
 					(unit 1)
@@ -6555,7 +6555,7 @@
 			(uuid "f1c710e2-2fbc-4a9c-b832-53fc24fcb8a8")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "J2")
 					(unit 1)
@@ -6637,7 +6637,7 @@
 			(uuid "64092fd8-8d84-462a-9d46-0310d7c61d98")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "C8")
 					(unit 1)
@@ -6715,7 +6715,7 @@
 			(uuid "9b04b405-e46b-40ac-9e14-d0dd60bc695f")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR015")
 					(unit 1)
@@ -6797,7 +6797,7 @@
 			(uuid "71ba7202-9569-4d3e-a97d-a231d6dd7c20")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "C5")
 					(unit 1)
@@ -6875,7 +6875,7 @@
 			(uuid "c308e40d-502e-48d8-be5e-7d30a56d1f3d")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR027")
 					(unit 1)
@@ -6953,7 +6953,7 @@
 			(uuid "fc198d81-2dc8-4631-b9ed-258c5a37677c")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR04")
 					(unit 1)
@@ -7031,7 +7031,7 @@
 			(uuid "25f6a910-024b-47c4-8318-9e11ae3240f0")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR023")
 					(unit 1)
@@ -7109,7 +7109,7 @@
 			(uuid "45206d9e-527a-4164-b988-7ed91f40e50a")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR024")
 					(unit 1)
@@ -7234,7 +7234,7 @@
 			(uuid "281e05f7-7a08-41f8-92dc-53300a186014")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "U3")
 					(unit 1)
@@ -7316,7 +7316,7 @@
 			(uuid "807ed265-a74d-4a6d-9990-6df4f0a7e162")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "C4")
 					(unit 1)
@@ -7394,7 +7394,7 @@
 			(uuid "e281b00c-ebe9-4e7c-bd34-763f698c9301")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR016")
 					(unit 1)
@@ -7470,7 +7470,7 @@
 			)
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "H4")
 					(unit 1)
@@ -7598,7 +7598,7 @@
 			(uuid "84c28e20-873b-47dd-82e6-953f280fa3d9")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "DS1")
 					(unit 1)
@@ -7676,7 +7676,7 @@
 			(uuid "9fde6ce2-fa63-43f8-9005-c33cebcc249f")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR011")
 					(unit 1)
@@ -7754,7 +7754,7 @@
 			(uuid "63a3b188-9f4d-4d9d-8390-3b88c8d37a1e")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR014")
 					(unit 1)
@@ -7832,7 +7832,7 @@
 			(uuid "fb44c470-75b3-4e81-8126-ffd0c2dc48b5")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR010")
 					(unit 1)
@@ -8037,7 +8037,7 @@
 			(uuid "ebe23a6c-45a1-4db2-a2ff-21f91f4e688b")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "A1")
 					(unit 1)
@@ -8119,7 +8119,7 @@
 			(uuid "8ed26514-b468-4b20-ad27-12984360d0ed")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "C10")
 					(unit 1)
@@ -8197,7 +8197,7 @@
 			(uuid "597bfeee-dae1-491a-8204-49c80a9a4ad5")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR01")
 					(unit 1)
@@ -8275,7 +8275,7 @@
 			(uuid "46e3da8b-e9a7-402b-a5e9-4645da159afd")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR013")
 					(unit 1)
@@ -8353,7 +8353,7 @@
 			(uuid "e25e656f-5871-4369-88a0-4263d32b1fce")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR05")
 					(unit 1)
@@ -8431,7 +8431,7 @@
 			(uuid "847e51f7-d9f7-47fe-8477-d8e95a4f5c7b")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR022")
 					(unit 1)
@@ -8509,7 +8509,7 @@
 			(uuid "32d5d99b-1e2d-4dac-bb3f-263de1b01f4f")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR03")
 					(unit 1)
@@ -8598,7 +8598,7 @@
 			(uuid "813fd3c5-9e74-400f-9ec7-88428cca67f6")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "SW1")
 					(unit 1)
@@ -8698,7 +8698,7 @@
 			(uuid "f6442c4a-0936-444c-baf8-b91da5609602")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "J5")
 					(unit 1)
@@ -8774,7 +8774,7 @@
 			)
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "H2")
 					(unit 1)
@@ -8852,7 +8852,7 @@
 			(uuid "db42ffef-cb35-4b50-9000-73a467df23d8")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR018")
 					(unit 1)
@@ -8940,7 +8940,7 @@
 			(uuid "31030840-1bdc-498f-b260-ab406f8befaa")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "J3")
 					(unit 1)
@@ -9018,7 +9018,7 @@
 			(uuid "31c4b9e1-42ea-444e-a520-6d24ba100bd2")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR02")
 					(unit 1)
@@ -9100,7 +9100,7 @@
 			(uuid "2c82a35a-06e4-4052-9530-fb8e8932a13d")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "C6")
 					(unit 1)
@@ -9182,7 +9182,7 @@
 			(uuid "3a2a19da-10c4-4b75-b0a8-ee920f3f3958")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "C9")
 					(unit 1)
@@ -9260,7 +9260,7 @@
 			(uuid "40487053-31fe-45c3-8202-f3da3c84cb7d")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR026")
 					(unit 1)
@@ -9338,7 +9338,7 @@
 			(uuid "d1b5a079-0020-472b-b48c-be6c19c13eb6")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR021")
 					(unit 1)
@@ -9420,7 +9420,7 @@
 			(uuid "9d1b79ec-4c63-49aa-a5d9-4230e43b08f9")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "C7")
 					(unit 1)
@@ -9502,7 +9502,7 @@
 			(uuid "de71aa5d-3a91-4c18-8072-deb8341dca17")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "C2")
 					(unit 1)
@@ -9580,7 +9580,7 @@
 			(uuid "89f0196d-785f-4e27-be7b-d77196f1e39d")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR025")
 					(unit 1)
@@ -9658,7 +9658,7 @@
 			(uuid "17556f8c-994a-4602-853c-7dab4d5c60f2")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR09")
 					(unit 1)
@@ -9783,7 +9783,7 @@
 			(uuid "19fe4c7a-2898-4ec1-a064-a0a5059aecac")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "U2")
 					(unit 1)
@@ -9859,7 +9859,7 @@
 			)
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "H1")
 					(unit 1)
@@ -9937,7 +9937,7 @@
 			(uuid "7969c077-91c8-4372-b0cf-900aed6dfe70")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR029")
 					(unit 1)
@@ -10015,7 +10015,7 @@
 			(uuid "f99c89ab-0671-4f2c-81ef-74c0f7f49534")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#FLG01")
 					(unit 1)
@@ -10095,7 +10095,7 @@
 			(uuid "dc6f13e3-509d-4aa5-9264-d5590dc0206b")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "D1")
 					(unit 1)
@@ -10173,7 +10173,7 @@
 			(uuid "69e3a6f3-649a-45e6-973a-b748e5299e57")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR019")
 					(unit 1)
@@ -10255,7 +10255,7 @@
 			(uuid "d6087d24-9b33-40ae-9715-5e06322317ac")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "C3")
 					(unit 1)
@@ -10333,7 +10333,7 @@
 			(uuid "3dbb4a76-2354-42f6-bc77-7ae1151cbe92")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR012")
 					(unit 1)
@@ -10411,7 +10411,7 @@
 			(uuid "45078ff8-29f7-4a16-87ba-58b4a9f88022")
 		)
 		(instances
-			(project "RMFlopulator"
+			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "#PWR07")
 					(unit 1)

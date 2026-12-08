@@ -1,8 +1,8 @@
-// RMFlopulator enclosure (full board with the MSP2806 TFT): base and lid, printable in PETG without supports.
+// RMFloppyEmulator enclosure (full board with the MSP2806 TFT): base and lid, printable in PETG without supports.
 // Copyright (C) 2026 Daniel Jameson. Licensed under the CERN-OHL-S v2 or any later version (see ../../LICENSE).
 //
-// Frame: the same as ../RMFlopulator.stl (x as KiCad's X, y = -KiCad Y, z up with the board's underside at z = 0).
-// Render one part:  openscad -D 'part="base"' -o base.stl rmflopulator_case.scad   (or "lid"; "assembly" for a preview)
+// Frame: the same as ../RMFloppyEmulator.stl (x as KiCad's X, y = -KiCad Y, z up with the board's underside at z = 0).
+// Render one part:  openscad -D 'part="base"' -o base.stl rmfloppyemulator_case.scad   (or "lid"; "assembly" for a preview)
 //
 // How it goes together
 //  * The base holds the main PCB on four short pegs through its mounting holes, over pillars and a shelf under its
@@ -18,7 +18,7 @@
 //    under the roof, the bump and the four sleeves.
 
 part = "assembly";       // "base", "lid" or "assembly" (base_asm and lid_asm: one part, in the assembled position)
-with_board = true;       // in the assembly view, also show the PCB and display from ../RMFlopulator.stl
+with_board = true;       // in the assembly view, also show the PCB and display from ../RMFloppyEmulator.stl
 fine = true;             // true: smooth curves for the final STLs; false: quick preview
 $fn = fine ? 128 : 48;
 CURVE = fine ? 64 : 24;  // segments in the edge roundings
@@ -199,5 +199,5 @@ else if (part == "lid_asm") lid();
 else {
     base();
     color("steelblue", 0.6) lid();
-    if (with_board) color("seagreen") import("../RMFlopulator.stl");   // the board and display, in place
+    if (with_board) color("seagreen") import("../RMFloppyEmulator.stl");   // the board and display, in place
 }

@@ -8,7 +8,7 @@
 	)
 	(paper "A4")
 	(title_block
-		(title "RMFlopulator - Lite")
+		(title "RMFloppyEmulator - Lite")
 		(date "2026-12-01")
 		(company "Copyright 2026 Daniel Jameson")
 		(comment 1 "Licensed under CERN-OHL-S v2 or any later version")
@@ -159,7 +159,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/8ee33adc-3a16-4c9e-84f1-473536701742")
 		(sheetname "/")
-		(sheetfile "RMFlopulator.kicad_sch")
+		(sheetfile "RMFloppyEmulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -317,7 +317,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/a87b5ce0-21a6-42bd-9883-cd2021676c3a")
 		(sheetname "/")
-		(sheetfile "RMFlopulator.kicad_sch")
+		(sheetfile "RMFloppyEmulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -468,7 +468,7 @@
 		(property ki_fp_filters "RaspberryPi?Pico?SMD*")
 		(path "/62553b9e-192e-49fe-be27-ebb29d147281")
 		(sheetname "/")
-		(sheetfile "RMFlopulator.kicad_sch")
+		(sheetfile "RMFloppyEmulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3269,7 +3269,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/3cabaafa-eb0c-4f6d-a420-3204cb9f5cd8")
 		(sheetname "/")
-		(sheetfile "RMFlopulator.kicad_sch")
+		(sheetfile "RMFloppyEmulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3427,7 +3427,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/1f75ab73-1f99-45f8-8f7b-fc3739657333")
 		(sheetname "/")
-		(sheetfile "RMFlopulator.kicad_sch")
+		(sheetfile "RMFloppyEmulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3585,7 +3585,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/62bccee7-2323-4fe9-bc43-cda937f1edd1")
 		(sheetname "/")
-		(sheetfile "RMFlopulator.kicad_sch")
+		(sheetfile "RMFloppyEmulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3743,7 +3743,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/a2ad71e0-06d5-4c0a-8086-5a91b218d9e2")
 		(sheetname "/")
-		(sheetfile "RMFlopulator.kicad_sch")
+		(sheetfile "RMFloppyEmulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -3901,7 +3901,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/0e0f06d3-506a-4db5-a20f-b5ed5adc9155")
 		(sheetname "/")
-		(sheetfile "RMFlopulator.kicad_sch")
+		(sheetfile "RMFloppyEmulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4059,7 +4059,7 @@
 		(property ki_fp_filters "SOIC*P1.27mm* DIP*W7.62mm* TSSOP*4.4x5mm*P0.65mm*")
 		(path "/391462d2-06be-42a0-a1a8-3afc83975421")
 		(sheetname "/")
-		(sheetfile "RMFlopulator.kicad_sch")
+		(sheetfile "RMFloppyEmulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4523,7 +4523,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/fc2c2c48-3b4d-431a-bf1b-4645238789e8")
 		(sheetname "/")
-		(sheetfile "RMFlopulator.kicad_sch")
+		(sheetfile "RMFloppyEmulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -4681,7 +4681,7 @@
 		(property ki_fp_filters "SOIC*P1.27mm* DIP*W7.62mm* TSSOP*4.4x5mm*P0.65mm*")
 		(path "/c0aa0096-6bc3-4ae1-96cc-62d56b56dd24")
 		(sheetname "/")
-		(sheetfile "RMFlopulator.kicad_sch")
+		(sheetfile "RMFloppyEmulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5145,7 +5145,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/e3a72bbf-32af-4ed7-b76b-642df9a1d164")
 		(sheetname "/")
-		(sheetfile "RMFlopulator.kicad_sch")
+		(sheetfile "RMFloppyEmulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5295,7 +5295,7 @@
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/f65cfbdd-c1ec-43b1-8460-d1f41ffdf1ec")
 		(sheetname "/")
-		(sheetfile "RMFlopulator.kicad_sch")
+		(sheetfile "RMFloppyEmulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5593,7 +5593,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/15dec34a-fe4e-4902-b6ff-f156f912a4ae")
 		(sheetname "/")
-		(sheetfile "RMFlopulator.kicad_sch")
+		(sheetfile "RMFloppyEmulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -5867,7 +5867,7 @@
 		)
 		(path "/50c4f5c3-3c3b-4c50-8d72-1b2621b3fabd")
 		(sheetname "/")
-		(sheetfile "RMFlopulator.kicad_sch")
+		(sheetfile "RMFloppyEmulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6334,7 +6334,7 @@
 		(property ki_fp_filters "RotaryEncoder*Switch*")
 		(path "/7db1dcb9-cee8-4afe-b514-c6fd6ea82c4c")
 		(sheetname "/")
-		(sheetfile "RMFlopulator.kicad_sch")
+		(sheetfile "RMFloppyEmulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6593,7 +6593,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/2783884d-f292-4a25-8ae4-c8d8c847109e")
 		(sheetname "/")
-		(sheetfile "RMFlopulator.kicad_sch")
+		(sheetfile "RMFloppyEmulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -6751,7 +6751,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/8ab2404a-dba2-4de4-aa5a-3591237cfe0d")
 		(sheetname "/")
-		(sheetfile "RMFlopulator.kicad_sch")
+		(sheetfile "RMFloppyEmulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7014,7 +7014,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/a5ab42f7-9576-4bc5-8a1f-6babcdd1a5a2")
 		(sheetname "/")
-		(sheetfile "RMFlopulator.kicad_sch")
+		(sheetfile "RMFloppyEmulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7172,7 +7172,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/8ec0f102-834f-40a2-865b-24caac73ee44")
 		(sheetname "/")
-		(sheetfile "RMFlopulator.kicad_sch")
+		(sheetfile "RMFloppyEmulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7322,7 +7322,7 @@
 		(property ki_fp_filters "DIN*")
 		(path "/7ddd4feb-15d8-4605-b410-9e4c7a250c79")
 		(sheetname "/")
-		(sheetfile "RMFlopulator.kicad_sch")
+		(sheetfile "RMFloppyEmulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7745,7 +7745,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/7310f312-b178-4b1a-944b-ce99d7b5aa9f")
 		(sheetname "/")
-		(sheetfile "RMFlopulator.kicad_sch")
+		(sheetfile "RMFloppyEmulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -7903,7 +7903,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/146c10d0-6b7d-4a37-a23e-a29fbe3daeb4")
 		(sheetname "/")
-		(sheetfile "RMFlopulator.kicad_sch")
+		(sheetfile "RMFloppyEmulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8061,7 +8061,7 @@
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/1dd1f946-3c45-46a4-9543-24844e82dd97")
 		(sheetname "/")
-		(sheetfile "RMFlopulator.kicad_sch")
+		(sheetfile "RMFloppyEmulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8357,7 +8357,7 @@
 		(property ki_fp_filters "C_*")
 		(path "/574502ca-095a-49c7-a2ae-5dbe1c841fb7")
 		(sheetname "/")
-		(sheetfile "RMFlopulator.kicad_sch")
+		(sheetfile "RMFloppyEmulator.kicad_sch")
 		(units
 			(unit
 				(name "A")
@@ -8515,7 +8515,7 @@
 		(property ki_fp_filters "R_*")
 		(path "/d3c0f22a-5b27-4844-b266-a8ca7da69ac3")
 		(sheetname "/")
-		(sheetfile "RMFlopulator.kicad_sch")
+		(sheetfile "RMFloppyEmulator.kicad_sch")
 		(units
 			(unit
 				(name "A")

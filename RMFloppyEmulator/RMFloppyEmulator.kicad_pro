@@ -508,7 +508,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "RMFlopulator.kicad_pro",
+    "filename": "RMFloppyEmulator.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -578,7 +578,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
-      "step": "RMFlopulator.step",
+      "step": "RMFloppyEmulator.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -708,7 +708,7 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "RMFlopulator.kicad_sch",
+        "filename": "RMFloppyEmulator.kicad_sch",
         "name": "Root",
         "uuid": "1c542d46-f7a1-40db-bd72-9a709195c6ae"
       }
