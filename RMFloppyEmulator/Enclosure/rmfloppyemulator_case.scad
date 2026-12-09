@@ -9,13 +9,15 @@
 //    edges (the pin tails hang in the gap between).
 //  * The lid's four sleeves press on the display module's PCB, with a short peg each through the display's own
 //    mounting holes, so the display is held down and the plug-in header joint is not left carrying the load.
-//  * A lap joint (the base's inner tongue inside the lid's outer skin) with eight small snap ridges; two pry notches
-//    at the seam on the left and right sides open it again.
+//  * A lap joint (the base's inner tongue inside the lid's outer skin), held by six snap latches: cantilever arms
+//    cut free from the inner part of the base wall, each with a hook that clicks into a window through the lid's
+//    skin: two at the front, two at the rear, one in the middle of each side. To open: press the hooks in through
+//    the windows and lift the lid by the bump.
 //  * The roof is low over the display (1.2 mm over the measured glass) with a raised bump across the full width at the rear,
-//    over the DIN socket, which is the tallest part (21.3 mm). The EC11 encoder mounts in the bump's roof beside the
-//    DIN; there is nothing under that part of the lid.
+//    over the DIN socket, which is the tallest part (21.3 mm). A taller pod on the bump's right-hand end holds the EC11
+//    encoder in its roof, with room under it for the encoder's wires to the SW1 header.
 // Print: base floor down, no supports. Lid roof up, as assembled (the bump can't be printed roof-down), with supports
-//    under the roof, the bump and the four sleeves.
+//    under the roof, the bump, the pod and the four sleeves.
 
 part = "assembly";       // "base", "lid" or "assembly" (base_asm and lid_asm: one part, in the assembled position)
 with_board = true;       // in the assembly view, also show the PCB and display from ../RMFloppyEmulator.stl
@@ -57,6 +59,12 @@ BUMP_W = 2.4;
 BUMP_IN_Y1 = 39.0;                     // its room runs from the rear wall to this KiCad Y (the DIN ends at Y 37.0)
 Z_ROOF_B = 22.2;                       // under the bump's roof
 Z_TOP_B = Z_ROOF_B + ROOF;
+// the encoder pod: the right-hand end of the bump, raised for the encoder's wires; the EC11 mounts in its roof
+POD_X0 = ENC_X - ENC_BASE_X / 2 - WALL;  // its outer left face (the room inside starts at the encoder's base)
+POD_H = 5.0;                           // how much higher than the bump; 0 for no pod
+Z_ROOF_P = Z_ROOF_B + POD_H;           // under the pod's roof
+Z_TOP_P = Z_ROOF_P + ROOF;
+assert(POD_X0 > DIN_X + 17.5 / 2, "the pod must stand clear of the DIN opening");
 assert(Z_TOP_B - Z_TOP > 1.5, "the bump must stand clear of the low roof");
 Z_SEAM = 9.6;                          // just under the SD card (z 10.23), so the card slot is a notch in the lid
 
@@ -65,7 +73,33 @@ LAP = 1.3;                             // the lid's outer skin
 CLR = 0.2;                             // clearance between tongue and skin
 TONGUE = WALL - LAP - CLR;             // 1.1 mm
 TONGUE_H = 4.0;
-BUMP = 0.45; GROOVE = 0.40;
+
+// snap latches (as in the MIDI2M4000 case): an arm of the tongue's thickness, cut from the inner part of the base
+// wall from ARM_Z0 up, with a hook on its outer face that springs out into a window in the lid's skin.
+// The MIDI2M4000 values, which print and snap well in PETG, and what they became here:
+//   hook_d 0.8 (deflection 0.55 past latch_clr) -> HOOK_D 1.0 (deflection and catch 0.8: the arm is thinner, so firmer)
+//   arm_t 1.6                                   -> 1.1, the tongue's thickness (WALL is only 2.6 mm)
+//   latch_side 0.6 (slit beside the arm)        -> ARM_SLIT 0.6, also behind the arm
+//   latch_clr 0.25 (arm in its lid pocket)      -> WIN_CLR 0.25, the window either side of the hook
+//   latch_play 0.15                             -> LATCH_PLAY 0.15
+//   hook_face 0.6, hook_ramp 1.6                -> HOOK_FACE 0.6, HOOK_RAMP 1.4 (up to the tongue's top)
+//   win_extra 1.0 (window above the hook face)  -> WIN_Z1: the window runs to just above the ramp's top
+//   strain < 2 % (150 * t * d / L^2)            -> the same assert
+ARM_W = 10.0;                          // arm width, along the wall
+ARM_Z0 = 0.5;                          // the arm's root: slits free it from the wall above this
+ARM_SLIT = 0.6;                        // slits each side of and behind the arm
+HOOK_D = 1.0;                          // hook depth past the arm (it overlaps the skin by HOOK_D - CLR)
+HOOK_Z = Z_SEAM + 2.0;                 // the hook's flat catch face (its underside)
+HOOK_FACE = 0.6;                       // the hook's vertical face
+ARM_TOP = Z_SEAM + TONGUE_H;           // the arm ends with the tongue
+HOOK_RAMP = ARM_TOP - HOOK_Z - HOOK_FACE;   // the lead-in on top of the hook
+WIN_CLR = 0.25;                        // window wider than the arm, per side
+LATCH_PLAY = 0.15;                     // the lid can lift this much before the hooks catch
+WIN_Z1 = ARM_TOP + 0.1;                // window top: above the ramp, so the sprung hook can't push the lid up
+ARM_DEFL = HOOK_D - CLR;               // how far the arm bends in as the lid goes on
+echo(latch_arm_len = HOOK_Z - ARM_Z0, latch_strain_pct = 150 * TONGUE * ARM_DEFL / pow(HOOK_Z - ARM_Z0, 2));
+assert(150 * TONGUE * ARM_DEFL / pow(HOOK_Z - ARM_Z0, 2) < 2.0, "latch arm strain too high for PETG");
+assert(WALL - TONGUE - ARM_SLIT >= 0.8, "the base wall behind the arm is too thin");
 
 // pegs and sleeves
 PEG_D = 2.9; PILLAR_D = 6.4; PEG_TOP = PCB_T + 0.8;
@@ -92,13 +126,20 @@ module on_wall(side, pos, len, pts) {
       :               [[0,1,0,pos],[1,0,0,Y(INY0)],[0,0,1,0],[0,0,0,1]];
     multmatrix(m) rotate([90, 0, 0]) linear_extrude(height = len, center = true) polygon(pts);
 }
-zb = Z_SEAM + 2.0;
-bump_pts   = [[TONGUE - 0.05, zb - 1.3], [TONGUE + BUMP, zb - 0.4], [TONGUE + BUMP, zb + 0.4], [TONGUE - 0.05, zb + 1.3]];
-groove_pts = [[TONGUE + CLR - 0.05, zb - 1.6], [TONGUE + CLR + GROOVE, zb - 0.7], [TONGUE + CLR + GROOVE, zb + 0.7], [TONGUE + CLR - 0.05, zb + 1.6]];
-// snap ridge positions: [side, position along the wall, length]
-SNAPS = [["L", Y(40), 12], ["L", Y(75), 12], ["R", Y(40), 12], ["R", Y(75), 12],
-         ["B", 45, 12], ["B", 112, 12], ["F", 45, 12], ["F", 112, 12]];
-module pry_notch(side, pos) on_wall(side, pos, 10, [[LAP, Z_SEAM - 1.2], [WALL + 1, Z_SEAM - 1.2], [WALL + 1, Z_SEAM + 1.2], [LAP, Z_SEAM + 1.2]]);
+// latch positions: [side, position along the wall]  (the rear ones clear the USB opening and the DIN)
+LATCHES = [["L", Y(57)], ["R", Y(57)],
+           ["B", 43], ["B", 112], ["F", 45], ["F", 112]];
+hook_pts = [[TONGUE - 0.05, HOOK_Z], [TONGUE + HOOK_D, HOOK_Z], [TONGUE + HOOK_D, HOOK_Z + HOOK_FACE],
+            [TONGUE - 0.05, ARM_TOP]];
+module latch_slits(side, pos) {       // free the arm: a slit each side, from the cavity out past its back, and one behind it
+    for (k = [-1, 1]) on_wall(side, pos + k * (ARM_W + ARM_SLIT) / 2, ARM_SLIT,
+        [[-1, ARM_Z0], [TONGUE + ARM_SLIT, ARM_Z0], [TONGUE + ARM_SLIT, ARM_TOP + 1], [-1, ARM_TOP + 1]]);
+    on_wall(side, pos, ARM_W + 2 * ARM_SLIT, [[TONGUE, ARM_Z0], [TONGUE + ARM_SLIT, ARM_Z0], [TONGUE + ARM_SLIT, Z_SEAM + 0.01], [TONGUE, Z_SEAM + 0.01]]);
+}
+module latch_window(side, pos) on_wall(side, pos, ARM_W + 2 * WIN_CLR,
+    [[TONGUE, HOOK_Z - LATCH_PLAY], [WALL + 1, HOOK_Z - LATCH_PLAY], [WALL + 1, WIN_Z1], [TONGUE, WIN_Z1]]);
+// the hook's ramp must be inside the skin's inner face (n = TONGUE + CLR) at the window's top edge
+assert(TONGUE + HOOK_D * (ARM_TOP - WIN_Z1) / HOOK_RAMP <= TONGUE + CLR, "latch ramp presses on the window top");
 
 // ---- cut-outs through the walls --------------------------------------------------------------------------------
 module rear_cuts() {
@@ -122,7 +163,7 @@ module base() difference() {
         }
         // the tongue
         translate([0, 0, Z_SEAM - 0.01]) linear_extrude(TONGUE_H + 0.01) difference() { cav2d(TONGUE); cav2d(0); }
-        for (s = SNAPS) on_wall(s[0], s[1], s[2], bump_pts);
+        for (l = LATCHES) on_wall(l[0], l[1], ARM_W, hook_pts);
         // shelf under the board's edges
         translate([0, 0, Z_FLOOR - 0.01]) linear_extrude(-Z_FLOOR + 0.01) intersection() {
             cav2d(0.01);
@@ -136,9 +177,9 @@ module base() difference() {
             translate([0, 0, PEG_TOP - 0.4]) cylinder(d1 = PEG_D, d2 = PEG_D - 0.8, h = 0.4);
         }
     }
+    for (l = LATCHES) latch_slits(l[0], l[1]);
     rear_cuts();
     front_cut(Z_SEAM + TONGUE_H + 1);
-    pry_notch("L", Y(58)); pry_notch("R", Y(58));
 }
 
 // ---- the lid ----------------------------------------------------------------------------------------------------
@@ -160,6 +201,19 @@ module lid_outer() minkowski() {
     }
     sphere(RB, $fn = CURVE);
 }
+// the pod's outer shape: a box out to the rear and right faces, rounded by the same 2 mm sphere, so it meets the lid's
+// own rear and right faces flush
+module pod_outer() if (POD_H > 0) minkowski() {
+    intersection() {
+        translate([0, 0, Z_SEAM - 4]) linear_extrude(Z_TOP_P - RB - (Z_SEAM - 4)) rr2d(OX0 + RB, OY0 + RB, OX1 - RB, OY1 - RB, R_OUT - RB);
+        translate([POD_X0 + RB, Y(STEP_FACE - RB), Z_SEAM - 5]) cube([OX1 - POD_X0, OY1 - Y(STEP_FACE - RB) + 5, Z_TOP_P + 10]);
+    }
+    sphere(RB, $fn = CURVE);
+}
+module pod_room() intersection() {
+    bump_room();
+    translate([POD_X0 + WALL, Y(INY0) - 60]) square([OX1 - POD_X0, 70]);
+}
 module bump_room() intersection() {
     cav2d(0);
     translate([INX0 - 5, Y(BUMP_IN_Y1)]) square([INX1 - INX0 + 10, Y(INY0) + 5 - Y(BUMP_IN_Y1)]);
@@ -168,10 +222,11 @@ module bump_room() intersection() {
 module lid() difference() {
     union() {
         difference() {
-            intersection() { lid_outer(); slab(Z_SEAM, Z_TOP_B + 1); }
+            intersection() { union() { lid_outer(); pod_outer(); } slab(Z_SEAM, max(Z_TOP_B, Z_TOP_P) + 1); }
             // the room under the roof, the room under the bump, and the rebate for the tongue
             translate([0, 0, Z_SEAM - 1]) linear_extrude(Z_ROOF - Z_SEAM + 1) cav2d(0);
             translate([0, 0, Z_SEAM - 1]) linear_extrude(Z_ROOF_B - Z_SEAM + 1) bump_room();
+            if (POD_H > 0) translate([0, 0, Z_SEAM - 1]) linear_extrude(Z_ROOF_P - Z_SEAM + 1) pod_room();
             translate([0, 0, Z_SEAM - 1]) linear_extrude(1 + TONGUE_H + 0.4) cav2d(WALL - LAP);
         }
         // sleeves on the display's PCB, with a short peg through each of its mounting holes
@@ -181,10 +236,9 @@ module lid() difference() {
             translate([0, 0, LIDPEG_BOT]) cylinder(d1 = LIDPEG_D - 0.8, d2 = LIDPEG_D, h = 0.4);
         }
     }
-    for (s = SNAPS) on_wall(s[0], s[1], s[2], groove_pts);
+    for (l = LATCHES) latch_window(l[0], l[1]);
     rear_cuts();
     front_cut(CARD_Z1 + 1.0);
-    pry_notch("L", Y(58)); pry_notch("R", Y(58));
     // the display window, with a chamfer on the outside
     translate([0, 0, Z_ROOF - 1]) linear_extrude(ROOF + 2) rr2d(WIN_X0, Y(WIN_Y1), WIN_X1, Y(WIN_Y0), 2);
     hull() {
@@ -192,7 +246,7 @@ module lid() difference() {
         translate([0, 0, Z_TOP + 0.001]) linear_extrude(0.001) rr2d(WIN_X0 - 1.0, Y(WIN_Y1) - 1.0, WIN_X1 + 1.0, Y(WIN_Y0) + 1.0, 3);
     }
     // the EC11: a hole for its M7 bushing, and an optional slot for the anti-rotation lug (towards the rear)
-    translate([ENC_X, Y(ENC_Y), Z_ROOF_B - 1]) { cylinder(d = ENC_HOLE, h = ROOF + 2);
+    translate([ENC_X, Y(ENC_Y), (POD_H > 0 ? Z_ROOF_P : Z_ROOF_B) - 1]) { cylinder(d = ENC_HOLE, h = ROOF + 2);
         if (ENC_LUG_W > 0) translate([-ENC_LUG_W / 2, 0, 0]) cube([ENC_LUG_W, ENC_LUG_REACH, ROOF + 2]); }
 }
 
@@ -201,7 +255,7 @@ if (part == "base") translate([0, 0, -Z_BOT]) base();
 else if (part == "lid") translate([0, 0, -Z_SEAM]) lid();      // roof up, with the seam on the bed
 else if (part == "base_asm") base();       // in the assembled position, for checking against the board
 else if (part == "lid_asm") lid();
-else {
+else if (part == "assembly") {   // any other value draws nothing, for use from another file
     base();
     color("steelblue", 0.6) lid();
     if (with_board) color("seagreen") import("../RMFloppyEmulator.stl");   // the board and display, in place
