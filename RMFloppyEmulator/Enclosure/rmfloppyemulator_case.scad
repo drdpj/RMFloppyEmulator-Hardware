@@ -11,7 +11,7 @@
 //    mounting holes, so the display is held down and the plug-in header joint is not left carrying the load.
 //  * A lap joint (the base's inner tongue inside the lid's outer skin) with eight small snap ridges; two pry notches
 //    at the seam on the left and right sides open it again.
-//  * The roof is low over the display (0.7 mm over the glass) with a raised bump across the full width at the rear,
+//  * The roof is low over the display (1.2 mm over the measured glass) with a raised bump across the full width at the rear,
 //    over the DIN socket, which is the tallest part (21.3 mm). The EC11 encoder mounts in the bump's roof beside the
 //    DIN; there is nothing under that part of the lid.
 // Print: base floor down, no supports. Lid roof up, as assembled (the bump can't be printed roof-down), with supports
@@ -30,7 +30,7 @@ HOLES = [[39.624, 46.99], [115.697, 46.99], [115.697, 90.932], [39.624, 90.932]]
 HOLE_D = 3.2;
 PCB_T = 1.6;                           // main PCB: z 0 .. 1.6
 DISP_Z0 = 12.64; DISP_Z1 = 14.24;      // display module PCB (its holes are at the same X, Y as the main board's)
-GLASS_TOP = 17.14;
+GLASS_TOP = 17.3;                      // measured on the assembled stack (the 3D model has 17.14)
 WIN_X0 = 44.7; WIN_X1 = 104.7; WIN_Y0 = 46.1; WIN_Y1 = 91.7;     // window: the active area plus 1.2 mm
 DIN_X = 84.8; DIN_Z = 11.59; DIN_BARREL = 14.0;                  // DIN-8 socket, at the rear
 USB_X = 58.6; USB_Z = 4.0;                                       // the Pico's micro-USB, at the rear
@@ -49,13 +49,16 @@ R_IN = 2.0; R_OUT = R_IN + WALL;       // vertical corner radii
 RE = 2.0;                              // radius of the rounded top and bottom edges
 Z_FLOOR = -3.0;                        // the pin tails reach -2.1
 Z_BOT = Z_FLOOR - FLOOR;
-Z_ROOF = GLASS_TOP + 0.66;             // under the low roof, 0.66 mm over the display glass
+ROOF_GAP = 1.2;                        // over the glass: covers the board sitting ~0.2 high and a support-roughened ceiling
+Z_ROOF = GLASS_TOP + ROOF_GAP;         // under the low roof
 Z_TOP = Z_ROOF + ROOF;
 // the bump over the DIN socket (X 74.1 .. 95.5, to Y 37.0, top at z 21.3), across the whole width of the case
 BUMP_W = 2.4;
 BUMP_IN_Y1 = 39.0;                     // its room runs from the rear wall to this KiCad Y (the DIN ends at Y 37.0)
 Z_ROOF_B = 22.2;                       // under the bump's roof
-Z_TOP_B = Z_ROOF_B + ROOF;Z_SEAM = 9.6;                          // just under the SD card (z 10.23), so the card slot is a notch in the lid
+Z_TOP_B = Z_ROOF_B + ROOF;
+assert(Z_TOP_B - Z_TOP > 1.5, "the bump must stand clear of the low roof");
+Z_SEAM = 9.6;                          // just under the SD card (z 10.23), so the card slot is a notch in the lid
 
 // lap joint
 LAP = 1.3;                             // the lid's outer skin
@@ -144,7 +147,7 @@ module base() difference() {
 // meets the low roof.  KiCad Y values below; the core is 2 mm inside the finished surface.
 RB = 2.0;
 STEP_FACE = BUMP_IN_Y1 + BUMP_W;               // the finished step face
-RC = 1.0; RF = 3.4;                            // core radii: finished 3.0 convex, 1.4 concave
+RC = 1.0; RF = Z_TOP_B - Z_TOP - RC;           // core radii: finished 3.0 convex; the concave one fills the rest of the step
 function core_profile() = let(
         ta = STEP_FACE - RB - RC, zb = Z_TOP_B - RB, zm = Z_TOP - RB, n = CURVE / 2,
         top = [for (i = [0:n]) let(a = 90 * i / n) [ta + RC * sin(a), zb - RC + RC * cos(a)]],
