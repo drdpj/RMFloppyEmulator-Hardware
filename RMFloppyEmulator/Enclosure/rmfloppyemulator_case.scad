@@ -67,6 +67,8 @@ BUMP = 0.45; GROOVE = 0.40;
 // pegs and sleeves
 PEG_D = 2.9; PILLAR_D = 6.4; PEG_TOP = PCB_T + 0.8;
 SLEEVE_D = 5.8; LIDPEG_BOT = DISP_Z0 - 0.4;
+SLEEVE_GAP = 0.5;                      // sleeve ends stop this far above the modelled display PCB top (the real stack sits ~0.2 high)
+LIDPEG_D = 2.7;                        // the lid's pegs, slimmer than the base's: the display's holes gripped 2.9 mm pegs
 
 // ---- helpers ----------------------------------------------------------------------------------------------------
 function Y(k) = -k;                    // KiCad Y -> this frame
@@ -171,9 +173,9 @@ module lid() difference() {
         }
         // sleeves on the display's PCB, with a short peg through each of its mounting holes
         for (h = HOLES) translate([h[0], Y(h[1]), 0]) {
-            translate([0, 0, DISP_Z1]) cylinder(d = SLEEVE_D, h = Z_ROOF - DISP_Z1 + 0.01);
-            translate([0, 0, LIDPEG_BOT + 0.4]) cylinder(d = PEG_D, h = DISP_Z1 - LIDPEG_BOT - 0.4 + 0.01);
-            translate([0, 0, LIDPEG_BOT]) cylinder(d1 = PEG_D - 0.8, d2 = PEG_D, h = 0.4);
+            translate([0, 0, DISP_Z1 + SLEEVE_GAP]) cylinder(d = SLEEVE_D, h = Z_ROOF - DISP_Z1 - SLEEVE_GAP + 0.01);
+            translate([0, 0, LIDPEG_BOT + 0.4]) cylinder(d = LIDPEG_D, h = DISP_Z1 + SLEEVE_GAP - LIDPEG_BOT - 0.4 + 0.01);
+            translate([0, 0, LIDPEG_BOT]) cylinder(d1 = LIDPEG_D - 0.8, d2 = LIDPEG_D, h = 0.4);
         }
     }
     for (s = SNAPS) on_wall(s[0], s[1], s[2], groove_pts);
