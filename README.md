@@ -5,7 +5,6 @@ KiCad hardware design files for RMFloppyEmulator, the RM 480Z disk unit replacem
 ## Contents
 
 - `RMFloppyEmulator/` — full project (KiCad project, schematic, PCB, custom footprints and 3D models, JLCPCB production files).
-- `RMFloppyEmulator - Lite/` — Lite variant of the same design.
 
 - `RMFloppyEmulator/Enclosure/` — 3D-printable two-part case for the full board (see below).
 

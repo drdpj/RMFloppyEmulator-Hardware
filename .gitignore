@@ -16,3 +16,6 @@ fp-info-cache
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# The Lite variant, until it is finished
+/RMFloppyEmulator - Lite/
