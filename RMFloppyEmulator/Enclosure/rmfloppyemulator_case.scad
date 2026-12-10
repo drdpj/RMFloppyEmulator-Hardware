@@ -13,7 +13,7 @@
 //    cut free from the inner part of the base wall, each with a hook that clicks into a window through the lid's
 //    skin: two at the front, two at the rear, one in the middle of each side. To open: press the hooks in through
 //    the windows and lift the lid by the bump.
-//  * The roof is low over the display (1.2 mm over the measured glass) with a raised bump across the full width at the rear,
+//  * The roof is low over the display (0.8 mm over its measured highest point) with a raised bump across the full width at the rear,
 //    over the DIN socket, which is the tallest part (21.3 mm). A taller pod on the bump's right-hand end holds the EC11
 //    encoder in its roof, with room under it for the encoder's wires to the SW1 header.
 // Print: base floor down, no supports. Lid roof up, as assembled (the bump can't be printed roof-down), with supports
@@ -31,12 +31,14 @@ BY0 = 20.32;  BY1 = 94.488;           // KiCad Y of the rear and front edges
 HOLES = [[39.624, 46.99], [115.697, 46.99], [115.697, 90.932], [39.624, 90.932]];   // M3 holes (KiCad X, Y)
 HOLE_D = 3.2;
 PCB_T = 1.6;                           // main PCB: z 0 .. 1.6
-DISP_Z0 = 12.64; DISP_Z1 = 14.24;      // display module PCB (its holes are at the same X, Y as the main board's)
-GLASS_TOP = 17.3;                      // measured on the assembled stack (the 3D model has 17.14)
+DISP_LIFT = 1.6;                       // the real display stands this much higher than in the 3D model (on its header):
+                                       // measured 14.2 (PCB) and 17.3 (glass) above the main PCB's top face, 9.1 above the seam
+DISP_Z0 = 12.64 + DISP_LIFT; DISP_Z1 = 14.24 + DISP_LIFT;   // display module PCB (its holes line up with the main board's)
+GLASS_TOP = 17.14 + DISP_LIFT;         // the display's highest point (18.7 measured in the printed base)
 WIN_X0 = 44.7; WIN_X1 = 104.7; WIN_Y0 = 46.1; WIN_Y1 = 91.7;     // window: the active area plus 1.2 mm
 DIN_X = 84.8; DIN_Z = 11.59; DIN_BARREL = 14.0;                  // DIN-8 socket, at the rear
 USB_X = 58.6; USB_Z = 4.0;                                       // the Pico's micro-USB, at the rear
-CARD_X0 = 63.25; CARD_X1 = 87.25; CARD_Z0 = 10.23; CARD_Z1 = 12.34;   // SD card sticking out of the front
+CARD_X0 = 63.25; CARD_X1 = 87.25; CARD_Z0 = 10.23 + DISP_LIFT; CARD_Z1 = 12.34 + DISP_LIFT;   // SD card (in the display's socket) sticking out of the front
 ENC_X = 107.25; ENC_Y = 29.0;          // EC11 shaft: between the DIN (to X 95.5) and the SW1 header (from X 119)
 ENC_HOLE = 7.4;                          // bushing hole (M7x0.75): raise for more tolerance
 ENC_LUG_W = 1.8; ENC_LUG_REACH = 4.7;    // lug slot width and reach from the shaft centre; ENC_LUG_W = 0 omits it
@@ -51,7 +53,7 @@ R_IN = 2.0; R_OUT = R_IN + WALL;       // vertical corner radii
 RE = 2.0;                              // radius of the rounded top and bottom edges
 Z_FLOOR = -3.0;                        // the pin tails reach -2.1
 Z_BOT = Z_FLOOR - FLOOR;
-ROOF_GAP = 1.2;                        // over the glass: covers the board sitting ~0.2 high and a support-roughened ceiling
+ROOF_GAP = 0.8;                        // under the roof, over that highest point (the printed roofs came out 0.1 mm low)
 Z_ROOF = GLASS_TOP + ROOF_GAP;         // under the low roof
 Z_TOP = Z_ROOF + ROOF;
 // the bump over the DIN socket (X 74.1 .. 95.5, to Y 37.0, top at z 21.3), across the whole width of the case
@@ -66,7 +68,7 @@ Z_ROOF_P = Z_ROOF_B + POD_H;           // under the pod's roof
 Z_TOP_P = Z_ROOF_P + ROOF;
 assert(POD_X0 > DIN_X + 17.5 / 2, "the pod must stand clear of the DIN opening");
 assert(Z_TOP_B - Z_TOP > 1.5, "the bump must stand clear of the low roof");
-Z_SEAM = 9.6;                          // just under the SD card (z 10.23), so the card slot is a notch in the lid
+Z_SEAM = 9.6;                          // under the SD card (CARD_Z0), so the card slot is a notch in the lid
 
 // lap joint
 LAP = 1.3;                             // the lid's outer skin
@@ -104,7 +106,7 @@ assert(WALL - TONGUE - ARM_SLIT >= 0.8, "the base wall behind the arm is too thi
 // pegs and sleeves
 PEG_D = 2.9; PILLAR_D = 6.4; PEG_TOP = PCB_T + 0.8;
 SLEEVE_D = 5.8; LIDPEG_BOT = DISP_Z0 - 0.4;
-SLEEVE_GAP = 0.5;                      // sleeve ends stop this far above the modelled display PCB top (the real stack sits ~0.2 high)
+SLEEVE_GAP = 0.5;                      // sleeve ends stop this far above the display PCB
 LIDPEG_D = 2.7;                        // the lid's pegs, slimmer than the base's: the display's holes gripped 2.9 mm pegs
 
 // ---- helpers ----------------------------------------------------------------------------------------------------
