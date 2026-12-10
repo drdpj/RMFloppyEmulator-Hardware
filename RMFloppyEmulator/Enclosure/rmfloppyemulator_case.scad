@@ -83,7 +83,7 @@ TONGUE_H = 4.0;
 //   arm_t 1.6                                   -> 1.1, the tongue's thickness (WALL is only 2.6 mm)
 //   latch_side 0.6 (slit beside the arm)        -> ARM_SLIT 0.6, also behind the arm
 //   latch_clr 0.25 (arm in its lid pocket)      -> WIN_CLR 0.25, the window either side of the hook
-//   latch_play 0.15                             -> LATCH_PLAY 0.15
+//   latch_play 0.15                             -> LATCH_PLAY 0.4 (at 0.15 the printed hooks didn't quite catch)
 //   hook_face 0.6, hook_ramp 1.6                -> HOOK_FACE 0.6, HOOK_RAMP 1.4 (up to the tongue's top)
 //   win_extra 1.0 (window above the hook face)  -> WIN_Z1: the window runs to just above the ramp's top
 //   strain < 2 % (150 * t * d / L^2)            -> the same assert
@@ -96,7 +96,7 @@ HOOK_FACE = 0.6;                       // the hook's vertical face
 ARM_TOP = Z_SEAM + TONGUE_H;           // the arm ends with the tongue
 HOOK_RAMP = ARM_TOP - HOOK_Z - HOOK_FACE;   // the lead-in on top of the hook
 WIN_CLR = 0.25;                        // window wider than the arm, per side
-LATCH_PLAY = 0.15;                     // the lid can lift this much before the hooks catch
+LATCH_PLAY = 0.4;                      // the lid can lift this much before the hooks catch (0.15 didn't let the printed hooks in)
 WIN_Z1 = ARM_TOP + 0.1;                // window top: above the ramp, so the sprung hook can't push the lid up
 ARM_DEFL = HOOK_D - CLR;               // how far the arm bends in as the lid goes on
 echo(latch_arm_len = HOOK_Z - ARM_Z0, latch_strain_pct = 150 * TONGUE * ARM_DEFL / pow(HOOK_Z - ARM_Z0, 2));

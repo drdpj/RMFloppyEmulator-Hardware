@@ -31,7 +31,7 @@ The latches follow the MIDI2M4000 enclosure's, which snap well in PETG. All are 
 | `TONGUE` (arm thickness) | 1.1 | `arm_t` 1.6 | Limited by the 2.6 mm wall. |
 | `ARM_SLIT` | 0.6 | `latch_side` 0.6 | Slits each side of the arm, and here also behind it. |
 | `WIN_CLR` | 0.25 | `latch_clr` 0.25 | Window clearance each side of the hook. |
-| `LATCH_PLAY` | 0.15 | `latch_play` 0.15 | How far the lid can lift once latched. Raise it if the lid won't seat fully. |
+| `LATCH_PLAY` | 0.4 | `latch_play` 0.15 | How far the lid can lift once latched. At 0.15 the printed hooks didn't quite catch. Raise it if they don't. |
 | `HOOK_FACE` / `HOOK_RAMP` | 0.6 / 1.4 | 0.6 / 1.6 | Flat catch face and lead-in ramp. |
 | `WIN_Z1` | just above the ramp | `win_extra` 1.0 | Window height above the hook, so the sprung hook can't push the lid up. |
 
