@@ -14,7 +14,7 @@ Prices are indicative UK prices inc. VAT, not checked live. "Have" = already on 
 | DS1 | 1 | MSP2806 2.8" 240x320 SPI TFT, ILI9341, with SD socket (the touch panel is not used) | AliExpress | 6-9 | No |
 | SW1 | 1 | EC11 rotary encoder with push switch, 15 mm shaft, M7 bushing, locating lug. Suggested: Bourns PEC11R-4215F-S0024 (24 detents), or Alps EC11E15244G1. | Farnell, RS, Mouser UK, Rapid | 1.50-3 | No |
 | - | 1 | Knob for the EC11's 6 mm shaft (check D-flat or knurled to match the shaft) | Farnell, RS, Rapid, eBay | 1-2 | No |
-| - | 1 | 5 x female-female Dupont leads (or 5 short wires and a 1x5 housing) from the encoder to SW1 | eBay, Pimoroni | 1 | No |
+| - | 5 | Short flexible wires and a little heatshrink, from the encoder's five pins to the SW1 header | Any | 1 | Probably |
 | - | 1 | Micro-USB cable (Pico 2 power and data) | Anywhere | 2 | Probably |
 | - | 1 | microSD card (the display's socket) | Anywhere | 5 | Probably |
 
@@ -22,7 +22,7 @@ Prices are indicative UK prices inc. VAT, not checked live. "Have" = already on 
 
 | Ref | Qty | Pins | Overall length | Notes |
 | --- | --- | --- | --- | --- |
-| SW1 | 1 | 1x5 | 12.70 mm | Male pin header. **Required**: it takes the encoder's wires. |
+| SW1 | 1 | 1x5 | 12.70 mm | Male pin header. **Required**. The encoder's five wires are soldered to its pins and heatshrinked, and it is then soldered into SW1. |
 | DS1 | 1 | 1x14 | 35.56 mm | **Female** socket, for the display's main header (display and power; the touch lines on it are not connected). The pads span 33.02 mm. |
 | DS1 | 1 | 1x4 | 10.16 mm | **Female** socket, for the display's SD card header. The pads span 7.62 mm, 81 mm from the 14-way. |
 | J1 DEBUG | 1 | 1x6 | 15.24 mm | Male pin header. *Optional*: only for debug connectivity. |
@@ -42,7 +42,7 @@ Work from the lowest parts to the tallest, so the board sits flat on the bench.
 5. **Headers:** the 1x5 for SW1 (required), then the 1x14 and 1x4 female sockets for DS1. Fit the display while soldering the sockets, so the two rows are aligned with its pins. Add J1, J2 and J3 only if you want debug connectivity.
 6. **DIN socket (J5):** last, as the tallest part (21.3 mm). Hold it flat to the board while you tack two pins, then do the rest and the shield tabs.
 
-Then fit the encoder, wired to SW1, and close the case.
+Before closing the case, solder the encoder's five wires to the SW1 header's pins and heatshrink each joint, then fit the encoder through the lid's pod with its nut.
 
 ## Enclosure
 
