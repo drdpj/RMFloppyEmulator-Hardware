@@ -6,7 +6,7 @@ Prices are indicative UK prices inc. VAT, not checked live. "Have" = already on 
 
 | Ref | Qty | Part | Suggested UK source | Approx £ | Have? |
 | --- | --- | --- | --- | --- | --- |
-| A1 | 1 | Raspberry Pi Pico (RP2040), plain, no headers: the board uses the castellated SMD pads. The `PicoH` is fine too. | Pimoroni, The Pi Hut, Kitronik, Farnell, RS | 4 | No |
+| A1 | 1 | Raspberry Pi **Pico 2** (RP2350), plain, no headers: the board uses the castellated SMD pads. The original Pico (RP2040) will not work. | Pimoroni, The Pi Hut, Kitronik, Farnell, RS | 4-5 | No |
 | U2, U3 | 2 | Texas Instruments MAX3232CD, SOIC-16 | RS 528258 | 0.86 each | Yes: 10 (RS inv. 2224093029 and 2224184727) |
 | C1-C10 | 10 | 100 nF, 50 V, X7R, ±10% ceramic. Built and tested with 0603 (Yageo CS0603KRX7R9BB104); 0805 also fits (see note 1) | RS 1988211 (0603); RS 205-3307 (KEMET C0805J104K5RACAUTO, 0805, pack of 25, £4.05 ex VAT) | 0.03-0.20 each | Yes: 100 x 0603 |
 | D1 | 1 | Schottky diode: schematic says MBR0520LT1G, SOD-123 | RS | 0.19 each | Substitute: 10 x onsemi MBR130LSFT1G, RS 7737715 (see note 2) |
@@ -15,7 +15,7 @@ Prices are indicative UK prices inc. VAT, not checked live. "Have" = already on 
 | SW1 | 1 | EC11 rotary encoder with push switch, 15 mm shaft, M7 bushing, locating lug. Suggested: Bourns PEC11R-4215F-S0024 (24 detents), or Alps EC11E15244G1. | Farnell, RS, Mouser UK, Rapid | 1.50-3 | No |
 | - | 1 | Knob for the EC11's 6 mm shaft (check D-flat or knurled to match the shaft) | Farnell, RS, Rapid, eBay | 1-2 | No |
 | - | 1 | 5 x female-female Dupont leads (or 5 short wires and a 1x5 housing) from the encoder to SW1 | eBay, Pimoroni | 1 | No |
-| - | 1 | Micro-USB cable (Pico power and data) | Anywhere | 2 | Probably |
+| - | 1 | Micro-USB cable (Pico 2 power and data) | Anywhere | 2 | Probably |
 | - | 1 | microSD card (the display's socket) | Anywhere | 5 | Probably |
 
 ## Headers (eBay, 2.54 mm pitch, single row)
@@ -38,7 +38,7 @@ Work from the lowest parts to the tallest, so the board sits flat on the bench.
 1. **ICs (U2, U3):** MAX3232CD, SOIC-16. Tack one corner pin, check the pin 1 dot and alignment, then do the rest (drag-solder or flux plus a fine tip).
 2. **Capacitors (C1-C10):** 100 nF. Tin one pad, tack one end, then the other.
 3. **Diode (D1):** the white bar (cathode) faces the Pico.
-4. **Pico (A1):** solder it by its castellated pads, checking it is flat and aligned first. Tack opposite corners, then do the rest. Match the USB socket end to the Pico outline on the silkscreen.
+4. **Pico 2 (A1):** solder it by its castellated pads, checking it is flat and aligned first. Tack opposite corners, then do the rest. Match the USB socket end to the Pico outline on the silkscreen.
 5. **Headers:** the 1x5 for SW1 (required), then the 1x14 and 1x4 female sockets for DS1. Fit the display while soldering the sockets, so the two rows are aligned with its pins. Add J1, J2 and J3 only if you want debug connectivity.
 6. **DIN socket (J5):** last, as the tallest part (21.3 mm). Hold it flat to the board while you tack two pins, then do the rest and the shield tabs.
 
