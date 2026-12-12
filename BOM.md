@@ -44,7 +44,7 @@ How to wire it is under [Cable](#cable), below.
 
 | Qty | Part | Source |
 | --- | --- | --- |
-| ~60 g | PETG filament (base and lid; print settings are in the README) | Any UK filament seller |
+| ~60 g | PETG filament (base and lid; print settings are in the [enclosure notes](RMFloppyEmulator/Enclosure/README.md)) | Any UK filament seller |
 | 1 | M7x0.75 nut for the encoder bushing (normally supplied with the encoder) | With the encoder |
 
 The case has no screws: the board sits on pegs and the lid snaps on.
