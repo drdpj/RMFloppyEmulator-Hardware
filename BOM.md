@@ -23,8 +23,8 @@ Prices are indicative UK prices inc. VAT, not checked live. "Have" = already on 
 | Ref | Qty | Pins | Overall length | Notes |
 | --- | --- | --- | --- | --- |
 | SW1 | 1 | 1x5 | 12.70 mm | Male pin header. **Required**: it takes the encoder's wires. |
-| DS1 | 1 | 1x14 | 35.56 mm | **Female** socket, for the display's main header. The pads span 33.02 mm. |
-| DS1 | 1 | 1x4 | 10.16 mm | **Female** socket, for the display's second header. The pads span 7.62 mm, 81 mm from the 14-way. |
+| DS1 | 1 | 1x14 | 35.56 mm | **Female** socket, for the display's main header (display and power; the touch lines on it are not connected). The pads span 33.02 mm. |
+| DS1 | 1 | 1x4 | 10.16 mm | **Female** socket, for the display's SD card header. The pads span 7.62 mm, 81 mm from the 14-way. |
 | J1 DEBUG | 1 | 1x6 | 15.24 mm | Male pin header. *Optional*: only for debug connectivity. |
 | J2 RS232 | 1 | 1x7 | 17.78 mm | Male pin header. *Optional*. |
 | J3 OLED | 1 | 1x4 | 10.16 mm | Male pin header. *Optional*. |
