@@ -18,7 +18,14 @@ This repository holds the board and its case. The firmware, the protocol documen
 
 ## License
 
+The hardware is Open Hardware, under the CERN-OHL-S v2 or any later version. The "S" means strongly reciprocal. In short:
+
+- **Building one for yourself** needs nothing more.
+- **Passing on or selling a unit, built from this design or a modified one,** means giving each recipient the complete source for it (the KiCad files and the enclosure's `.scad`), or telling them where to get it, for example a link in the documentation or on the packaging.
+- **Modifying the design** (including using it as part of a larger design) means the result is licensed under the same CERN-OHL-S, as a whole. Keep the existing copyright and licence notices, and add a notice saying that you changed it, when, and briefly how.
+- **Parts of the design that are not yours** (library parts, off-the-shelf components) keep their own licences.
+- **Don't imply endorsement:** don't use the names of the licensor or CERN to suggest they back your version.
+
+That is a summary, not the licence: the full text, which is what applies, is in [LICENSE](LICENSE). The firmware is a separate work, under the GPL-3.0-or-later (see the [firmware repository](https://github.com/drdpj/RMFloppyEmulator)).
 
 This source describes Open Hardware and is licensed under the CERN-OHL-S v2 or any later version. You may redistribute and modify this documentation and make products using it under the terms of the CERN-OHL-S v2 (https://ohwr.org/CERN-OHL-S-v2.pdf). This documentation is distributed WITHOUT ANY EXPRESS OR IMPLIED WARRANTY, INCLUDING OF MERCHANTABILITY, SATISFACTORY QUALITY AND FITNESS FOR A PARTICULAR PURPOSE. Please see the CERN-OHL-S v2 for applicable conditions.
-
-The full license text is in [LICENSE](LICENSE).
