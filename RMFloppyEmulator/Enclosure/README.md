@@ -53,6 +53,19 @@ All of these are near the top of the `.scad`. Re-export only the part named.
 | The encoder's bushing is tight in its hole | `ENC_HOLE` (7.4) | Lid |
 | More or less room for the encoder's wires | `POD_H` (5.0); 0 removes the pod | Lid |
 
+## Choosing an encoder
+
+The case is fitted to a common EC11-style encoder with an M7x0.75 threaded bushing, which the 7.4 mm hole (`ENC_HOLE`) takes. EC11s vary, so check yours against these before printing the lid. All the values are near the top of the `.scad`, and only the lid changes.
+
+| Check | Parameter | Here | Notes |
+| --- | --- | --- | --- |
+| Bushing diameter | `ENC_HOLE` | 7.4 | Some encoders have a 6 mm bushing, or a different thread. Set the hole a little over the thread's outside diameter. |
+| Locating lug | `ENC_LUG_W`, `ENC_LUG_REACH` | 1.8, 4.7 | The slot for the lug on the front of the body, which stops it turning. Its width, and its distance from the shaft's centre, differ between makes. Set `ENC_LUG_W` to 0 for none, or if your encoder has no lug. |
+| Body size | `ENC_BASE_X`, `ENC_BASE_Y` | 18.7, 16.2 | The pod's room for the body under the roof. Check it against the datasheet's body dimensions, with the pins and any bracket. |
+| Thread length | `ROOF` | 2.4 | The bushing's thread has to stand through the roof (2.4 mm) with enough left for the nut. Short-thread encoders may need a thinner roof around the hole. |
+| Shaft | - | 15 mm, 6 mm | The knob decides this: match the knob to the shaft's diameter, flat or knurl, and its length. |
+| Height under the pod | `POD_H` | 5.0 | The room for the wires. A taller body needs a higher pod. |
+
 ## Latch sizes
 
 The latches follow the MIDI2M4000 enclosure's, which snap well in PETG. All are parameters near the top of the `.scad`:
@@ -77,6 +90,6 @@ openscad --backend=manifold -D 'part="base"' -o rmfloppyemulator_base.stl rmflop
 
 `--backend=manifold` needs an OpenSCAD development snapshot (2023 or later); leave it out on 2021.01.
 
-Test-printed with the STLs in this folder: the base and lid clip together properly and securely with `HOOK_D` 1.3 and `LATCH_PLAY` 0.4, and the lid closes over the display (`DISP_LIFT`). Earlier prints showed the hooks didn't come far enough forward at `HOOK_D` 1.0, and didn't quite catch at `LATCH_PLAY` 0.15. The DIN and USB openings fit real plugs. Not yet checked: the encoder's orientation and 7.4 mm bushing hole.
+Test-printed with the STLs in this folder: the base and lid clip together properly and securely with `HOOK_D` 1.3 and `LATCH_PLAY` 0.4, and the lid closes over the display (`DISP_LIFT`). Earlier prints showed the hooks didn't come far enough forward at `HOOK_D` 1.0, and didn't quite catch at `LATCH_PLAY` 0.15. The DIN and USB openings fit real plugs, and the encoder fits its hole.
 
 Back to the [hardware repository](../../README.md). The parts list and build guide are in the [BOM](../../BOM.md), and the firmware is in the [main project](https://github.com/drdpj/RMFloppyEmulator).
