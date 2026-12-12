@@ -16,7 +16,7 @@ For one unit, without the PCB (order that from the Gerbers in `RMFloppyEmulator/
 | - | 1 | Knob for the EC11's 6 mm shaft (match D-flat or knurled to the shaft) | Farnell, RS, Rapid, eBay |
 | - | 5 | Short flexible wires and a little heatshrink, from the encoder's five pins to the SW1 header | Any |
 | - | 1 | Micro-USB cable (Pico 2 power and data) | Anywhere |
-| - | 1 | microSD card, in the display's socket | Anywhere |
+| - | 1 | microSD card in a microSD-to-SD adapter, for the display's full-size SD slot (a full-size SD card works too, but they are harder to find now) | Anywhere |
 
 ### Headers (2.54 mm pitch, single row)
 
