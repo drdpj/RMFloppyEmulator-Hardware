@@ -4,6 +4,10 @@ Hardware for the RMFloppyEmulator, a Raspberry Pi Pico 2 replacement for the MD1
 
 This repository holds the board and its case. The firmware, the protocol documentation and the tools are in the main project: **[drdpj/RMFloppyEmulator](https://github.com/drdpj/RMFloppyEmulator)**.
 
+## Who made what
+
+The schematic and the PCB layout were designed by hand by Daniel Jameson, not by AI. Claude (Anthropic's AI assistant) helped with the enclosure, the KiCad model, symbol and footprint of the MSP2806 display, and the documentation (this README, the BOM and the cable diagram). Everything was reviewed and tested by the author on real hardware.
+
 ## Where to start
 
 - **[BOM.md](BOM.md)**: the parts list with suggested UK suppliers, the soldering order, and the wiring for the cable to the 480Z.
