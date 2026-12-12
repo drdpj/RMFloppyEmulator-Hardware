@@ -12,7 +12,7 @@ For one unit, without the PCB (order that from the Gerbers in `RMFloppyEmulator/
 | D1 | 1 | Schottky diode, SOD-123: MBR0520LT1G, or the onsemi MBR130LSFT1G (SOD-123FL, 1 A 30 V), RS 7737715, which also fits the pads | RS |
 | J5 | 1 | 8-pin 262° DIN socket, PCB mount (FM6728 footprint; see note 2) | Switch Electronics 553363 |
 | DS1 | 1 | MSP2806 2.8" 240x320 SPI TFT with SD socket. The controller can be ILI9341 or ST7789. The touch panel is not used. | AliExpress |
-| SW1 | 1 | EC11 rotary encoder with push switch, 15 mm shaft, M7 bushing, locating lug. Suggested: Bourns PEC11R-4215F-S0024 (24 detents), or Alps EC11E15244G1. | Farnell, RS, Mouser UK, Rapid |
+| SW1 | 1 | EC11-type rotary encoder with push switch: 6 mm D-flat shaft (15 or 20 mm long), M7 bushing, locating lug. The prototype uses a generic 20-detent EC11. Options and the one setting that depends on the part are in note 3. | eBay, Amazon, AliExpress; Farnell, RS, Mouser UK |
 | - | 1 | Knob for the EC11's 6 mm shaft (match D-flat or knurled to the shaft) | Farnell, RS, Rapid, eBay |
 | - | 5 | Short flexible wires and a little heatshrink, from the encoder's five pins to the SW1 header | Any |
 | - | 1 | Micro-USB cable (Pico 2 power and data) | Anywhere |
@@ -86,4 +86,10 @@ The plug's pin face is the mirror image of the socket's, so go by the numbers mo
 
 1. The footprint for C1-C10 is 0805. 0603 capacitors hand-solder across the pads, but they are more fiddly, so 0805 is the better choice for a first build. Any 100 nF part will do as long as it is X7R (it holds its capacitance over temperature and voltage, unlike Y5V or Z5U) and rated 16 V or more. The common Yageo CC0805KRX7R9BB104 (RS 669-8842) is only sold as a reel of 4000, hence the KEMET pack of 25.
 2. J5 uses the `DIN-8SA_FM6728_Horizontal` footprint, which suits the Switch Electronics socket. A different make of DIN socket may have different pin positions, pin spacing or mounting tabs, so check its datasheet against the footprint and edit the footprint if they differ. Changing the socket's height or outline also affects the case, whose rear bump is sized for the DIN at 21.3 mm.
+3. **The encoder (SW1).** Any EC11-type encoder with a push switch fits the board and the case: the wires go to the SW1 header, and the lid takes an M7 bushing with a locating lug, with room for a body up to 18.7 x 16.2 mm. What differs between parts is how many detents (clicks) they have per pulse:
+   - **One pulse per detent** works with the firmware's default, `rotary = full`. The prototype's encoder is one of these: a generic EC11 with 20 detents and 20 pulses, a 15 mm D-flat shaft and a 12.5 mm wide body, bought on eBay. Search eBay, Amazon or AliExpress for "EC11 rotary encoder 20 pulse 15mm D shaft switch"; they are about £1 each, often in packs of 5 or 10. Buy the bare encoder with five pins, not a KY-040 module: the module's circuit board doesn't fit the lid's pod. Bourns PEC11R-4215F-S0024 (24 detents, 24 pulses, 15 mm flatted shaft, with switch; Farnell, RS, Mouser UK) is a branded choice of the same kind.
+   - **Two detents per pulse** needs `rotary = half` in `RMFE.CFG`, or "Knob" in the unit's settings; otherwise the knob steps only on every other click. Alps EC11E15244G1 (30 detents, 15 pulses, 20 mm D-flat shaft, with switch; Farnell 2064986, RS) is one of these.
+   - If the knob turns the wrong way, add `,reverse` (`rotary = full,reverse`), or pick the reversed choice in the settings.
+
+   The firmware's [SD card guide](https://github.com/drdpj/RMFloppyEmulator/blob/main/docs/sd-card.md) describes the `rotary` setting.
 
