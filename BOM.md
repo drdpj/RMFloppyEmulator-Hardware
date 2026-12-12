@@ -49,6 +49,8 @@ How to wire it is under [Cable](#cable), below.
 
 The case has no screws: the board sits on pegs and the lid snaps on.
 
+Total: about £17-25 per unit, depending on the display and encoder.
+
 ## Soldering order
 
 Work from the lowest parts to the tallest, so the board sits flat on the bench.
