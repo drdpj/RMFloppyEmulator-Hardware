@@ -79,7 +79,7 @@ TONGUE_H = 4.0;
 // snap latches (as in the MIDI2M4000 case): an arm of the tongue's thickness, cut from the inner part of the base
 // wall from ARM_Z0 up, with a hook on its outer face that springs out into a window in the lid's skin.
 // The MIDI2M4000 values, which print and snap well in PETG, and what they became here:
-//   hook_d 0.8 (deflection 0.55 past latch_clr) -> HOOK_D 1.0 (deflection and catch 0.8: the arm is thinner, so firmer)
+//   hook_d 0.8 (deflection 0.55 past latch_clr) -> HOOK_D 1.3 (deflection and catch 1.1: the printed hooks at 1.0 did not come forward far enough)
 //   arm_t 1.6                                   -> 1.1, the tongue's thickness (WALL is only 2.6 mm)
 //   latch_side 0.6 (slit beside the arm)        -> ARM_SLIT 0.6, also behind the arm
 //   latch_clr 0.25 (arm in its lid pocket)      -> WIN_CLR 0.25, the window either side of the hook
@@ -90,7 +90,7 @@ TONGUE_H = 4.0;
 ARM_W = 10.0;                          // arm width, along the wall
 ARM_Z0 = 0.5;                          // the arm's root: slits free it from the wall above this
 ARM_SLIT = 0.6;                        // slits each side of and behind the arm
-HOOK_D = 1.0;                          // hook depth past the arm (it overlaps the skin by HOOK_D - CLR)
+HOOK_D = 1.3;                          // hook depth past the arm (it overlaps the skin by HOOK_D - CLR)
 HOOK_Z = Z_SEAM + 2.0;                 // the hook's flat catch face (its underside)
 HOOK_FACE = 0.6;                       // the hook's vertical face
 ARM_TOP = Z_SEAM + TONGUE_H;           // the arm ends with the tongue
@@ -101,6 +101,7 @@ WIN_Z1 = ARM_TOP + 0.1;                // window top: above the ramp, so the spr
 ARM_DEFL = HOOK_D - CLR;               // how far the arm bends in as the lid goes on
 echo(latch_arm_len = HOOK_Z - ARM_Z0, latch_strain_pct = 150 * TONGUE * ARM_DEFL / pow(HOOK_Z - ARM_Z0, 2));
 assert(150 * TONGUE * ARM_DEFL / pow(HOOK_Z - ARM_Z0, 2) < 2.0, "latch arm strain too high for PETG");
+assert(TONGUE + HOOK_D < WALL - 0.05, "the hook tip would poke out through the lid skin");
 assert(WALL - TONGUE - ARM_SLIT >= 0.8, "the base wall behind the arm is too thin");
 
 // pegs and sleeves

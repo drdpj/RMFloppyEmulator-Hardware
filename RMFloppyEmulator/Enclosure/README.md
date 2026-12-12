@@ -49,7 +49,7 @@ All of these are near the top of the `.scad`. Re-export only the part named.
 | The sleeves press on the display PCB, or it rattles | `SLEEVE_GAP` (0.5) | Lid |
 | The hooks don't click into their windows | Raise `LATCH_PLAY` (0.4) | Lid |
 | The lid rattles once latched | Lower `LATCH_PLAY` | Lid |
-| The latches are too stiff, or too weak | `HOOK_D` (1.0) | Base |
+| The latches are too stiff, or too weak | `HOOK_D` (1.3) | Base |
 | The encoder's bushing is tight in its hole | `ENC_HOLE` (7.4) | Lid |
 | More or less room for the encoder's wires | `POD_H` (5.0); 0 removes the pod | Lid |
 
@@ -59,7 +59,7 @@ The latches follow the MIDI2M4000 enclosure's, which snap well in PETG. All are 
 
 | Parameter | Here | MIDI2M4000 | Notes |
 | --- | --- | --- | --- |
-| `HOOK_D` | 1.0 | `hook_d` 0.8 | Hook depth. Here the arm bends in, and the hook catches, by `HOOK_D` − 0.2 = 0.8 mm (MIDI: 0.55). |
+| `HOOK_D` | 1.3 | `hook_d` 0.8 | Hook depth. Here the arm bends in, and the hook catches, by `HOOK_D` − 0.2 = 1.1 mm (MIDI: 0.55). At 1.0 the printed hooks did not come forward far enough. The tip must stay inside the lid's outer face: `TONGUE` + `HOOK_D` must be under `WALL` (2.6). |
 | `TONGUE` (arm thickness) | 1.1 | `arm_t` 1.6 | Limited by the 2.6 mm wall. |
 | `ARM_SLIT` | 0.6 | `latch_side` 0.6 | Slits each side of the arm, and here also behind it. |
 | `WIN_CLR` | 0.25 | `latch_clr` 0.25 | Window clearance each side of the hook. |
@@ -67,7 +67,7 @@ The latches follow the MIDI2M4000 enclosure's, which snap well in PETG. All are 
 | `HOOK_FACE` / `HOOK_RAMP` | 0.6 / 1.4 | 0.6 / 1.6 | Flat catch face and lead-in ramp. |
 | `WIN_Z1` | just above the ramp | `win_extra` 1.0 | Window height above the hook, so the sprung hook can't push the lid up. |
 
-The file `assert()`s that the arm stays under 2 % strain (it is 1.1 %), like the MIDI2M4000 one.
+The file `assert()`s that the arm stays under 2 % strain (it is 1.5 %), like the MIDI2M4000 one.
 
 Render from the command line with, for example:
 
