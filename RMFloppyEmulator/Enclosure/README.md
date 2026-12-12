@@ -77,6 +77,6 @@ openscad --backend=manifold -D 'part="base"' -o rmfloppyemulator_base.stl rmflop
 
 `--backend=manifold` needs an OpenSCAD development snapshot (2023 or later); leave it out on 2021.01.
 
-Test-printed: the base and lid clip together properly with `HOOK_D` 1.3 and `LATCH_PLAY` 0.4, and the lid closes over the display (`DISP_LIFT`). Earlier prints showed the hooks didn't come far enough forward at `HOOK_D` 1.0, and didn't quite catch at `LATCH_PLAY` 0.15. Not yet checked: the DIN and USB openings against real plugs, and the encoder's orientation and 7.4 mm bushing hole.
+Test-printed with the STLs in this folder: the base and lid clip together properly and securely with `HOOK_D` 1.3 and `LATCH_PLAY` 0.4, and the lid closes over the display (`DISP_LIFT`). Earlier prints showed the hooks didn't come far enough forward at `HOOK_D` 1.0, and didn't quite catch at `LATCH_PLAY` 0.15. The DIN and USB openings fit real plugs. Not yet checked: the encoder's orientation and 7.4 mm bushing hole.
 
 Back to the [hardware repository](../../README.md). The parts list and build guide are in the [BOM](../../BOM.md), and the firmware is in the [main project](https://github.com/drdpj/RMFloppyEmulator).
