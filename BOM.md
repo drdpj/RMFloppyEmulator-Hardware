@@ -1,22 +1,22 @@
 # Bill of materials and build guide
 
-For one unit, without the PCB (order that from the Gerbers in `RMFloppyEmulator/jlcpcb/`). Prices are indicative UK prices, not checked live.
+For one unit, without the PCB (order that from the Gerbers in `RMFloppyEmulator/jlcpcb/`).
 
 ## Electronics
 
-| Ref | Qty | Part | Suggested UK source | Approx £ |
-| --- | --- | --- | --- | --- |
-| A1 | 1 | Raspberry Pi **Pico 2** (RP2350), plain, no headers: the board uses its castellated pads. The original Pico (RP2040) will not work. | Pimoroni, The Pi Hut, Kitronik, Farnell, RS | 4-5 |
-| U2, U3 | 2 | Texas Instruments MAX3232CD, SOIC-16 | RS 528258 | 0.86 each |
-| C1-C10 | 10 | 100 nF, 50 V, X7R, ±10% ceramic, 0805 or 0603 (see note 1). 0603: Yageo CS0603KRX7R9BB104, RS 1988211. 0805: KEMET C0805J104K5RACAUTO, RS 205-3307. | RS | 0.03-0.20 each |
-| D1 | 1 | Schottky diode, SOD-123: MBR0520LT1G, or the onsemi MBR130LSFT1G (SOD-123FL, 1 A 30 V), RS 7737715, which also fits the pads | RS | 0.19 each |
-| J5 | 1 | 8-pin 262° DIN socket, PCB mount (FM6728 footprint; see note 2) | Switch Electronics 553363 | 1.26 each |
-| DS1 | 1 | MSP2806 2.8" 240x320 SPI TFT with SD socket. The controller can be ILI9341 or ST7789. The touch panel is not used. | AliExpress | 6-9 |
-| SW1 | 1 | EC11 rotary encoder with push switch, 15 mm shaft, M7 bushing, locating lug. Suggested: Bourns PEC11R-4215F-S0024 (24 detents), or Alps EC11E15244G1. | Farnell, RS, Mouser UK, Rapid | 1.50-3 |
-| - | 1 | Knob for the EC11's 6 mm shaft (match D-flat or knurled to the shaft) | Farnell, RS, Rapid, eBay | 1-2 |
-| - | 5 | Short flexible wires and a little heatshrink, from the encoder's five pins to the SW1 header | Any | 1 |
-| - | 1 | Micro-USB cable (Pico 2 power and data) | Anywhere | 2 |
-| - | 1 | microSD card, in the display's socket | Anywhere | 5 |
+| Ref | Qty | Part | Suggested UK source |
+| --- | --- | --- | --- |
+| A1 | 1 | Raspberry Pi **Pico 2** (RP2350), plain, no headers: the board uses its castellated pads. The original Pico (RP2040) will not work. | Pimoroni, The Pi Hut, Kitronik, Farnell, RS |
+| U2, U3 | 2 | Texas Instruments MAX3232CD, SOIC-16 | RS 528258 |
+| C1-C10 | 10 | 100 nF, 50 V, X7R, ±10% ceramic, 0805 or 0603 (see note 1). 0603: Yageo CS0603KRX7R9BB104, RS 1988211. 0805: KEMET C0805J104K5RACAUTO, RS 205-3307. | RS |
+| D1 | 1 | Schottky diode, SOD-123: MBR0520LT1G, or the onsemi MBR130LSFT1G (SOD-123FL, 1 A 30 V), RS 7737715, which also fits the pads | RS |
+| J5 | 1 | 8-pin 262° DIN socket, PCB mount (FM6728 footprint; see note 2) | Switch Electronics 553363 |
+| DS1 | 1 | MSP2806 2.8" 240x320 SPI TFT with SD socket. The controller can be ILI9341 or ST7789. The touch panel is not used. | AliExpress |
+| SW1 | 1 | EC11 rotary encoder with push switch, 15 mm shaft, M7 bushing, locating lug. Suggested: Bourns PEC11R-4215F-S0024 (24 detents), or Alps EC11E15244G1. | Farnell, RS, Mouser UK, Rapid |
+| - | 1 | Knob for the EC11's 6 mm shaft (match D-flat or knurled to the shaft) | Farnell, RS, Rapid, eBay |
+| - | 5 | Short flexible wires and a little heatshrink, from the encoder's five pins to the SW1 header | Any |
+| - | 1 | Micro-USB cable (Pico 2 power and data) | Anywhere |
+| - | 1 | microSD card, in the display's socket | Anywhere |
 
 ### Headers (2.54 mm pitch, single row)
 
@@ -33,23 +33,21 @@ All the pads are 1.7 mm with 1.0 mm drills, so standard 0.64 mm square pins fit.
 
 ### The 480Z lead
 
-| Qty | Part | Suggested UK source | Approx £ |
-| --- | --- | --- | --- |
-| 2 | 8-pin DIN plug (262°), solder cup. Or reuse RM's own disc unit lead, which is wired the same way. | Switch Electronics, Farnell, RS | 2-3 each |
-| 1 m | Multicore cable, at least 7 cores (pins 1-5, 7 and 8), screened if possible | Farnell, RS, Rapid | 3-5 |
+| Qty | Part | Suggested UK source |
+| --- | --- | --- |
+| 2 | 8-pin DIN plug (262°), solder cup. Or reuse RM's own disc unit lead, which is wired the same way. | Switch Electronics, Farnell, RS |
+| 1 m | Multicore cable, at least 7 cores (pins 1-5, 7 and 8), screened if possible | Farnell, RS, Rapid |
 
 How to wire it is under [Cable](#cable), below.
 
 ### Enclosure
 
-| Qty | Part | Source | Approx £ |
-| --- | --- | --- | --- |
-| ~60 g | PETG filament (base and lid; print settings are in the README) | Any UK filament seller | 1-2 |
-| 1 | M7x0.75 nut for the encoder bushing (normally supplied with the encoder) | With the encoder | - |
+| Qty | Part | Source |
+| --- | --- | --- |
+| ~60 g | PETG filament (base and lid; print settings are in the README) | Any UK filament seller |
+| 1 | M7x0.75 nut for the encoder bushing (normally supplied with the encoder) | With the encoder |
 
 The case has no screws: the board sits on pegs and the lid snaps on.
-
-Total: about £17-25 per unit, depending on the display and encoder.
 
 ## Soldering order
 
@@ -86,3 +84,4 @@ The plug's pin face is the mirror image of the socket's, so go by the numbers mo
 
 1. The footprint for C1-C10 is 0805. 0603 capacitors hand-solder across the pads, but they are more fiddly, so 0805 is the better choice for a first build. Any 100 nF part will do as long as it is X7R (it holds its capacitance over temperature and voltage, unlike Y5V or Z5U) and rated 16 V or more. The common Yageo CC0805KRX7R9BB104 (RS 669-8842) is only sold as a reel of 4000, hence the KEMET pack of 25.
 2. J5 uses the `DIN-8SA_FM6728_Horizontal` footprint, which suits the Switch Electronics socket. A different make of DIN socket may have different pin positions, pin spacing or mounting tabs, so check its datasheet against the footprint and edit the footprint if they differ. Changing the socket's height or outline also affects the case, whose rear bump is sized for the DIN at 21.3 mm.
+
