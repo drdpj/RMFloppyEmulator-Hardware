@@ -10,7 +10,7 @@ For one unit, without the PCB (order that from the Gerbers in `RMFloppyEmulator/
 | U2, U3 | 2 | Texas Instruments MAX3232CD, SOIC-16 | RS 528258 | 0.86 each |
 | C1-C10 | 10 | 100 nF, 50 V, X7R, ±10% ceramic, 0805 or 0603 (see note 1). 0603: Yageo CS0603KRX7R9BB104, RS 1988211. 0805: KEMET C0805J104K5RACAUTO, RS 205-3307. | RS | 0.03-0.20 each |
 | D1 | 1 | Schottky diode, SOD-123: MBR0520LT1G, or the onsemi MBR130LSFT1G (SOD-123FL, 1 A 30 V), RS 7737715, which also fits the pads | RS | 0.19 each |
-| J5 | 1 | 8-pin 262° DIN socket, PCB mount (FM6728 footprint) | Switch Electronics 553363 | 1.26 each |
+| J5 | 1 | 8-pin 262° DIN socket, PCB mount (FM6728 footprint; see note 2) | Switch Electronics 553363 | 1.26 each |
 | DS1 | 1 | MSP2806 2.8" 240x320 SPI TFT with SD socket. The controller can be ILI9341 or ST7789. The touch panel is not used. | AliExpress | 6-9 |
 | SW1 | 1 | EC11 rotary encoder with push switch, 15 mm shaft, M7 bushing, locating lug. Suggested: Bourns PEC11R-4215F-S0024 (24 detents), or Alps EC11E15244G1. | Farnell, RS, Mouser UK, Rapid | 1.50-3 |
 | - | 1 | Knob for the EC11's 6 mm shaft (match D-flat or knurled to the shaft) | Farnell, RS, Rapid, eBay | 1-2 |
@@ -85,3 +85,4 @@ The plug's pin face is the mirror image of the socket's, so go by the numbers mo
 ## Notes
 
 1. The footprint for C1-C10 is 0805. 0603 capacitors hand-solder across the pads, but they are more fiddly, so 0805 is the better choice for a first build. Any 100 nF part will do as long as it is X7R (it holds its capacitance over temperature and voltage, unlike Y5V or Z5U) and rated 16 V or more. The common Yageo CC0805KRX7R9BB104 (RS 669-8842) is only sold as a reel of 4000, hence the KEMET pack of 25.
+2. J5 uses the `DIN-8SA_FM6728_Horizontal` footprint, which suits the Switch Electronics socket. A different make of DIN socket may have different pin positions, pin spacing or mounting tabs, so check its datasheet against the footprint and edit the footprint if they differ. Changing the socket's height or outline also affects the case, whose rear bump is sized for the DIN at 21.3 mm.
