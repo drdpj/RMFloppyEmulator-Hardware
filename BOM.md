@@ -18,6 +18,11 @@ Prices are indicative UK prices inc. VAT, not checked live. "Have" = already on 
 | - | 1 | Micro-USB cable (Pico 2 power and data) | Anywhere | 2 | Probably |
 | - | 1 | microSD card (the display's socket) | Anywhere | 5 | Probably |
 
+| - | 2 | 8-pin DIN plug (262°, 8-way), solder cup, for the 480Z lead. Or reuse RM's own disc unit lead, which is wired the same way. | Switch Electronics, Farnell, RS | 2-3 each | No |
+| - | 1m | Multicore cable, at least 7 cores (pins 1-5, 7 and 8) with an overall screen if you can | Farnell, RS, Rapid | 3-5 | No |
+
+The 480Z lead is a plug-to-plug crossover: see [Cable](#cable).
+
 ## Headers (eBay, 2.54 mm pitch, single row)
 
 | Ref | Qty | Pins | Overall length | Notes |
@@ -30,6 +35,24 @@ Prices are indicative UK prices inc. VAT, not checked live. "Have" = already on 
 | J3 OLED | 1 | 1x4 | 10.16 mm | Male pin header. *Optional*. |
 
 All the pads are 1.7 mm with 1.0 mm drills, so standard 0.64 mm square pins fit. The case's `DISP_LIFT` of 1.6 mm assumes the display stands that much higher than the KiCad 3D model.
+
+## Cable
+
+The board's DIN socket is wired the way the back of the MD1 was, so it takes RM's own disc unit lead: a symmetric null modem, 1-5, 2-7, 3-8, 4-4, with pin 6 not connected. It is the same lead either way round.
+
+![Cable wiring](cable.svg)
+
+| Unit plug pin | Carries | 480Z plug pin |
+| --- | --- | --- |
+| 1 | CTS to the 480Z | 5 |
+| 2 | DCD to the 480Z | 7 |
+| 3 | RxD to the 480Z | 8 |
+| 4 | Signal earth | 4 |
+| 5 | RTS from the 480Z | 1 |
+| 7 | DTR from the 480Z | 2 |
+| 8 | TxD from the 480Z | 3 |
+
+The plug's pin face is the mirror image of the socket's, so go by the numbers moulded on the connectors and check with a meter before connecting. Details: the firmware repo's `docs/hardware.md`.
 
 ## Soldering order
 
