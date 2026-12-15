@@ -11,7 +11,7 @@ For one unit, without the PCB (order that from the Gerbers in `RMFloppyEmulator/
 | C1-C10 | 10 | 100 nF, 50 V, X7R, ±10% ceramic, 0805 or 0603 (see note 1). 0603: Yageo CS0603KRX7R9BB104, RS 1988211. 0805: KEMET C0805J104K5RACAUTO, RS 205-3307. | RS |
 | D1 | 1 | Schottky diode, SOD-123: MBR0520LT1G, or the onsemi MBR130LSFT1G (SOD-123FL, 1 A 30 V), RS 7737715, which also fits the pads | RS |
 | J5 | 1 | 8-pin 262° DIN socket, PCB mount (FM6728 footprint; see note 2) | Switch Electronics 553363 |
-| DS1 | 1 | MSP2806 2.8" 240x320 SPI TFT with SD socket. The controller can be ILI9341 or ST7789. The touch panel is not used. | AliExpress |
+| DS1 | 1 | MSP2806 2.8" 240x320 SPI TFT with SD socket, **PCB 50 x 86 mm** (see note 4). The active area is 43.2 x 57.6 mm. The controller can be ILI9341 or ST7789. The touch panel is not used. | AliExpress |
 | SW1 | 1 | EC11-type rotary encoder with push switch: 6 mm D-flat shaft (15 or 20 mm long), M7 bushing, locating lug. The prototype uses a generic 20-detent EC11. Options and the one setting that depends on the part are in note 3. | eBay, Amazon, AliExpress; Farnell, RS, Mouser UK |
 | - | 1 | Knob for the EC11's 6 mm shaft (match D-flat or knurled to the shaft) | Farnell, RS, Rapid, eBay |
 | - | 5 | Short flexible wires and a little heatshrink, from the encoder's five pins to the SW1 header | Any |
@@ -92,4 +92,5 @@ The plug's pin face is the mirror image of the socket's, so go by the numbers mo
    - If the knob turns the wrong way, add `,reverse` (`rotary = full,reverse`), or pick the reversed choice in the settings.
 
    The firmware's [SD card guide](https://github.com/drdpj/RMFloppyEmulator/blob/main/docs/sd-card.md) describes the `rotary` setting.
+4. **The display (DS1).** Buy a module whose PCB is **50 x 86 mm** (2.8" diagonal, 240x320). The case, the header positions and the SD slot opening were all measured from a module of this size. A shorter 2.8" module won't fit the case, even if its listing says 2.8". Check the PCB length in the listing or the measurements against your module before ordering.
 
