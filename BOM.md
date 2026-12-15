@@ -92,5 +92,5 @@ The plug's pin face is the mirror image of the socket's, so go by the numbers mo
    - If the knob turns the wrong way, add `,reverse` (`rotary = full,reverse`), or pick the reversed choice in the settings.
 
    The firmware's [SD card guide](https://github.com/drdpj/RMFloppyEmulator/blob/main/docs/sd-card.md) describes the `rotary` setting.
-4. **The display (DS1).** Buy a module whose PCB is **50 x 86 mm** (2.8" diagonal, 240x320). The case, the header positions and the SD slot opening were all measured from a module of this size. A shorter 2.8" module won't fit the case, even if its listing says 2.8". Check the PCB length in the listing or the measurements against your module before ordering.
+4. **The display (DS1).** Buy a module whose PCB is **50 x 86 mm** (2.8" diagonal, 240x320). The case, the header positions and the SD slot opening were all measured from a module of this size. A shorter 2.8" module, about 82 mm long, won't fit the case, even if its listing says 2.8". Check the PCB length in the listing before ordering.
 
