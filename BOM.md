@@ -92,5 +92,5 @@ The plug's pin face is the mirror image of the socket's, so go by the numbers mo
    - If the knob turns the wrong way, add `,reverse` (`rotary = full,reverse`), or pick the reversed choice in the settings.
 
    The firmware's [SD card guide](https://github.com/drdpj/RMFloppyEmulator/blob/main/docs/sd-card.md) describes the `rotary` setting.
-4. **The display (DS1).** Buy a module with an **ILI9341** controller and a **50 x 86 mm** PCB (2.8" diagonal, 240x320). The case, the header positions and the SD slot opening were all measured from a module of this size. The **ST7789V** version, about 81.7 mm long, doesn't fit the case and doesn't work with this board, even though its listing also says 2.8". Check the controller and PCB length in the listing before ordering.
+4. **The display (DS1).** Buy a module with an **ILI9341** controller and a **50 x 86 mm** PCB (2.8" diagonal, 240x320). The case, the header positions and the SD slot opening were all measured from a module of this size. The **ST7789V** version, about 81.7 mm long, doesn't work with this PCB design (it may work with the firmware, but not on this board), and it doesn't fit the case, even though its listing also says 2.8". Check the controller and PCB length in the listing before ordering.
 
