@@ -59,7 +59,7 @@ Work from the lowest parts to the tallest, so the board sits flat on the bench.
 2. **Capacitors (C1-C10):** 100 nF. Tin one pad, tack one end, then the other.
 3. **Diode (D1):** the white bar (cathode) faces the Pico.
 4. **Pico 2 (A1):** solder it by its castellated pads. Check it is flat and aligned first, tack opposite corners, then do the rest. Match the USB socket end to the Pico outline on the silkscreen.
-5. **Headers:** the 1x5 for SW1, then the 1x14 and 1x4 female sockets for DS1. Plug the display into the sockets while soldering them, so the two rows line up with its pins. Fit J1, J2 and J3 only if you want debug connectivity.
+5. **Headers:** the 1x5 for SW1, then the 1x14 and 1x4 female sockets for DS1. Plug the display into the sockets while soldering them, so the two rows line up with its pins. Fit J1 only if you want debug connectivity. Fit J2 if you wish to wire a cable directly to the board, and J3 if you wish to use an OLED display and separate SD reader connected to the 4-pin header of DS1.
 6. **DIN socket (J5):** last, as it is the tallest part (21.3 mm). Hold it flat to the board while you tack two pins, then do the rest and the shield tabs.
 
 Before closing the case, solder the encoder's five wires to the SW1 header's pins and heatshrink each joint (or do this before fitting the header). Then fit the encoder through the lid's pod with its nut.
