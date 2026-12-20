@@ -6,7 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "RMFloppyEmulator")
-		(date "2026-12-01")
+		(date "2026-12-20")
+		(rev "1")
 		(company "Copyright 2026 Daniel Jameson")
 		(comment 1 "Licensed under CERN-OHL-S v2 or any later version")
 		(comment 2 "See LICENSE in the project repository")
@@ -5148,6 +5149,16 @@
 	)
 	(wire
 		(pts
+			(xy 132.08 50.8) (xy 144.78 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59d6b2a7-8b6e-4758-9249-2969f21f576a")
+	)
+	(wire
+		(pts
 			(xy 36.83 114.3) (xy 43.18 114.3)
 		)
 		(stroke
@@ -5398,6 +5409,16 @@
 	)
 	(wire
 		(pts
+			(xy 132.08 48.26) (xy 144.78 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7a41c1d-a31e-4e8c-ace4-4e3c92ff81c3")
+	)
+	(wire
+		(pts
 			(xy 181.61 119.38) (xy 195.58 119.38)
 		)
 		(stroke
@@ -5516,6 +5537,16 @@
 		)
 		(uuid "137fb88d-9e69-4822-bdd8-54f3f3b93aed")
 	)
+	(label "SD_SCK"
+		(at 144.78 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "17712383-0201-485b-89c9-99e5d8ed2190")
+	)
 	(label "TFT_SCK"
 		(at 214.63 83.82 180)
 		(effects
@@ -5585,6 +5616,16 @@
 			(justify right bottom)
 		)
 		(uuid "1fb5f0b0-f735-4f3b-a807-3904febdc21f")
+	)
+	(label "SD_MISO"
+		(at 144.78 45.72 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "2fb95b92-64d5-4925-8cf7-e47a579980c4")
 	)
 	(label "TFT_LED"
 		(at 127 99.06 180)
@@ -6067,6 +6108,16 @@
 		(uuid "e60ab7bf-69ac-46de-b428-5e84c0cc9015")
 	)
 	(label "SD_CS"
+		(at 144.78 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f0d0195e-aefe-4d4a-90c7-279873a0211a")
+	)
+	(label "SD_CS"
 		(at 162.56 91.44 0)
 		(effects
 			(font
@@ -6095,6 +6146,16 @@
 			(justify right bottom)
 		)
 		(uuid "f46064de-4359-4549-b96d-7bbc03a370b5")
+	)
+	(label "SD_MOSI"
+		(at 144.78 43.18 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f4adc614-c0e8-47df-abb4-36abaeb211a3")
 	)
 	(label "RTS"
 		(at 83.82 76.2 0)
@@ -9027,6 +9088,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:+5V")
+		(at 132.08 48.26 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8ce45dff-601a-4f35-88bc-739316a4f774")
+		(property "Reference" "#PWR020"
+			(at 132.08 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5V"
+			(at 132.08 44.1269 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+5V\""
+			(at 132.08 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "85fb2058-36be-4908-9e26-72b0c5e9a7f3")
+		)
+		(instances
+			(project "RMFloppyEmulator"
+				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
+					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small")
 		(at 36.83 118.11 0)
 		(unit 1)
@@ -9511,6 +9650,100 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:Conn_01x06_Pin")
+		(at 149.86 45.72 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "af032f63-2694-4922-a8c0-2e200559d096")
+		(property "Reference" "J4"
+			(at 150.5712 43.2378 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "SD Reader"
+			(at 150.5712 45.6621 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical"
+			(at 149.86 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x06, script generated"
+			(at 149.86 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f239767a-408f-4272-a5f9-2a20eef60d25")
+		)
+		(pin "2"
+			(uuid "3510d68c-05ae-4c4a-afed-33c1f4612585")
+		)
+		(pin "3"
+			(uuid "5dec2495-124b-4ebe-83bc-9521644ecb62")
+		)
+		(pin "4"
+			(uuid "d3b10892-6249-4753-9773-8db52f4e8905")
+		)
+		(pin "5"
+			(uuid "7550c915-4be6-4fb0-a086-60e0893f5308")
+		)
+		(pin "6"
+			(uuid "d710b429-cb0b-447a-aa81-050845d53a59")
+		)
+		(instances
+			(project "RMFloppyEmulator"
+				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
+					(reference "J4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 151.13 125.73 0)
 		(unit 1)
@@ -9862,6 +10095,84 @@
 			(project "RMFloppyEmulator"
 				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
 					(reference "H1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 132.08 50.8 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ccb1d7a2-1b0d-4a94-9eca-1bf6ae3814d6")
+		(property "Reference" "#PWR017"
+			(at 132.08 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 132.08 54.9331 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 132.08 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 132.08 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 132.08 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0abbd09c-2d8c-495c-ae0a-a4b958c2023d")
+		)
+		(instances
+			(project "RMFloppyEmulator"
+				(path "/1c542d46-f7a1-40db-bd72-9a709195c6ae"
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
