@@ -156,6 +156,7 @@ def main():
         html_to_pdf(chrome, cover_html(), parts["cover"], work)
         run(cli, "sch", "export", "pdf", "--output", parts["sch"], SCH)
         run(cli, "pcb", "export", "pdf", "--mode-single", "--scale", "0", "--layers", "F.Silkscreen,Edge.Cuts",
+            "--black-and-white",  # the theme's pale silkscreen colour is hard to read on paper
             "--output", parts["silk"], PCB)
         run(cli, "pcb", "export", "pdf", "--mode-single", "--scale", "0", "--layers", "F.Fab,Edge.Cuts",
             "--sketch-pads-on-fab-layers", "--output", parts["fab"], PCB)
