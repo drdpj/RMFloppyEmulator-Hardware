@@ -1,0 +1,75 @@
+# Rebuilds RMFloppyEmulator-hardware.pdf (cover, schematic, PCB, BOM and build guide) whenever its sources
+# change on main, and commits it back. Pull requests get the PDF as a downloadable artifact instead.
+name: Hardware PDF
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "RMFloppyEmulator/RMFloppyEmulator.kicad_sch"
+      - "RMFloppyEmulator/RMFloppyEmulator.kicad_pcb"
+      - "RMFloppyEmulator/RMFloppyEmulator.kicad_pro"
+      - "BOM.md"
+      - "cable.svg"
+      - "tools/build_hardware_pdf.py"
+      - "tools/requirements.txt"
+      - ".github/workflows/hardware-pdf.yml"
+  pull_request:
+    paths:
+      - "RMFloppyEmulator/RMFloppyEmulator.kicad_sch"
+      - "RMFloppyEmulator/RMFloppyEmulator.kicad_pcb"
+      - "RMFloppyEmulator/RMFloppyEmulator.kicad_pro"
+      - "BOM.md"
+      - "cable.svg"
+      - "tools/**"
+      - ".github/workflows/hardware-pdf.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hardware-pdf-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install KiCad 10 and fonts
+        run: |
+          sudo add-apt-repository --yes ppa:kicad/kicad-10.0-releases
+          sudo apt-get update
+          # kicad-cli only: the board and schematic embed their footprints and symbols, so the libraries aren't needed
+          sudo apt-get install --yes --no-install-recommends kicad fonts-noto-core
+          kicad-cli version
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python packages
+        run: pip install -r tools/requirements.txt
+
+      - name: Build the PDF
+        env:
+          BROWSER: google-chrome   # preinstalled on GitHub's Ubuntu runners
+        run: python tools/build_hardware_pdf.py
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: RMFloppyEmulator-hardware
+          path: RMFloppyEmulator-hardware.pdf
+
+      - name: Commit the PDF to main
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add RMFloppyEmulator-hardware.pdf
+          if git diff --cached --quiet; then echo "PDF unchanged"; exit 0; fi
+          git commit -m "Rebuild hardware PDF for ${GITHUB_SHA::7}"
+          git pull --rebase origin main
+          git push origin HEAD:main
