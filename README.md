@@ -19,7 +19,7 @@ The schematic and the PCB layout were designed by hand by Daniel Jameson, not by
 - `RMFloppyEmulator/`: the KiCad project (schematic, PCB, custom footprints and 3D models for the DIN socket and the MSP2806 display, the display's symbol and generator script) and the JLCPCB production files in `jlcpcb/`: the Gerbers and drill files in `gerber/`, and `production_files/GERBER-RMFloppyEmulator.zip`, which is the file to upload to JLCPCB.
 - `RMFloppyEmulator/Enclosure/`: the case.
 - `BOM.md` and `cable.svg`: the parts, build guide and cable diagram.
-- `RMFloppyEmulator-hardware.pdf`: the schematic, PCB layout, BOM and build guide in one printable file. GitHub Actions rebuilds it, and the Gerbers, drill files and Gerber zip in `RMFloppyEmulator/jlcpcb/`, whenever the schematic, PCB or BOM change on `main` (`.github/workflows/hardware-pdf.yml`). To build them yourself: `pip install -r tools/requirements.txt`, then `python tools/build_hardware_pdf.py` (needs KiCad 10 and Chrome or Edge) and `python tools/build_gerbers.py` (needs KiCad 10). The BOM and CPL files in `jlcpcb/production_files/`, for JLCPCB assembly, are not rebuilt.
+- `RMFloppyEmulator-hardware.pdf`: the schematic, PCB layout, BOM and build guide in one printable file. GitHub Actions rebuilds it, and the Gerbers, drill files and Gerber zip in `RMFloppyEmulator/jlcpcb/`, whenever the schematic, PCB or BOM change on `main` (`.github/workflows/hardware-pdf.yml`). To build them yourself: `pip install -r tools/requirements.txt`, then `python tools/build_hardware_pdf.py` (needs KiCad 10 and Chrome or Edge) and `python tools/build_gerbers.py` (needs KiCad 10).
 
 ## License
 

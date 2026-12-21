@@ -19,3 +19,7 @@ desktop.ini
 
 # The Lite variant, until it is finished
 /RMFloppyEmulator - Lite/
+
+# JLCPCB assembly files from the JLCPCB Tools plugin: not used (the boards are hand-assembled)
+RMFloppyEmulator/jlcpcb/production_files/BOM-*.csv
+RMFloppyEmulator/jlcpcb/production_files/CPL-*.csv

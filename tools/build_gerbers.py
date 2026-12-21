@@ -8,7 +8,6 @@ Gerber X2 with netlist attributes, 4.6 mm; Excellon in inches, decimal, PTH and 
 Zones are refilled first if they are out of date.
 
 A file whose only change is its creation date is left alone, so an unchanged board gives no diff.
-The plugin's BOM and CPL files (for JLCPCB assembly) are not touched.
 
 Usage:  python tools/build_gerbers.py      (needs KiCad 10's kicad-cli; see build_hardware_pdf.py)
 """
