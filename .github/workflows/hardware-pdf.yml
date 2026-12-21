@@ -1,6 +1,7 @@
-# Rebuilds RMFloppyEmulator-hardware.pdf (cover, schematic, PCB, BOM and build guide) whenever its sources
-# change on main, and commits it back. Pull requests get the PDF as a downloadable artifact instead.
-name: Hardware PDF
+# Rebuilds RMFloppyEmulator-hardware.pdf (cover, schematic, PCB, BOM and build guide) and the JLCPCB Gerbers,
+# drill files and GERBER zip in RMFloppyEmulator/jlcpcb/ whenever their sources change on main, and commits them
+# back. Pull requests get them as a downloadable artifact instead.
+name: Hardware PDF and Gerbers
 
 on:
   push:
@@ -11,8 +12,7 @@ on:
       - "RMFloppyEmulator/RMFloppyEmulator.kicad_pro"
       - "BOM.md"
       - "cable.svg"
-      - "tools/build_hardware_pdf.py"
-      - "tools/requirements.txt"
+      - "tools/**"
       - ".github/workflows/hardware-pdf.yml"
   pull_request:
     paths:
@@ -58,18 +58,23 @@ jobs:
           BROWSER: google-chrome   # preinstalled on GitHub's Ubuntu runners
         run: python tools/build_hardware_pdf.py
 
+      - name: Build the Gerbers
+        run: python tools/build_gerbers.py
+
       - uses: actions/upload-artifact@v4
         with:
           name: RMFloppyEmulator-hardware
-          path: RMFloppyEmulator-hardware.pdf
+          path: |
+            RMFloppyEmulator-hardware.pdf
+            RMFloppyEmulator/jlcpcb/production_files/GERBER-RMFloppyEmulator.zip
 
-      - name: Commit the PDF to main
+      - name: Commit the PDF and Gerbers to main
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add RMFloppyEmulator-hardware.pdf
-          if git diff --cached --quiet; then echo "PDF unchanged"; exit 0; fi
-          git commit -m "Rebuild hardware PDF for ${GITHUB_SHA::7}"
+          git add RMFloppyEmulator-hardware.pdf RMFloppyEmulator/jlcpcb/gerber RMFloppyEmulator/jlcpcb/production_files
+          if git diff --cached --quiet; then echo "Nothing changed"; exit 0; fi
+          git commit -m "Rebuild hardware PDF and Gerbers for ${GITHUB_SHA::7}"
           git pull --rebase origin main
           git push origin HEAD:main
